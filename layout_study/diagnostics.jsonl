@@ -1,0 +1,8 @@
+{"layout": "native16", "exists": false, "archives": 72, "schema_skips": 0, "matches": 131}
+{"layout": "native16", "exists": true, "archives": 72, "schema_skips": 68, "matches": 131}
+{"layout": "mixed16", "exists": false, "archives": 72, "schema_skips": 0, "matches": 131}
+{"layout": "mixed16", "exists": true, "archives": 72, "schema_skips": 0, "matches": 131}
+{"layout": "native64", "exists": false, "archives": 20, "schema_skips": 0, "matches": 131}
+{"layout": "native64", "exists": true, "archives": 20, "schema_skips": 15, "matches": 131}
+{"layout": "group64", "exists": false, "archives": 23, "schema_skips": 0, "matches": 131}
+{"layout": "group64", "exists": true, "archives": 23, "schema_skips": 19, "matches": 131}

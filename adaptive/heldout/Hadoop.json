@@ -1,0 +1,187 @@
+{
+  "dataset": "Hadoop",
+  "n": 179993,
+  "source": "478c19a633a3eabc02668f791dab218179cee9638ce9287cafe3aa5ffbde4544",
+  "binary": "0e93160258eb5e1e1c28f3e0ab8c7e0699b8cb835e36039c26fb510ce4556895",
+  "index_s": 0.046440598999936356,
+  "compress_s": 0.697456288000069,
+  "json_bytes": 23190225,
+  "single_s": 0.22471511399999144,
+  "single_bytes": 1014566,
+  "shard_bytes": 1297884,
+  "index_bytes": 86373,
+  "seal": {
+    "index.json": "58bb348ef12584e181a4c19fcd42467679de7a81aa733c7e203772902b321c61",
+    "shards/c11509bd-6685-47c3-80ce-a2d6487aa252": "aa18d488c9c57784644b48d2fd9c1f822bd3614addd81638033535bc9bb4057e",
+    "shards/154f3d97-a54e-42ca-9237-081649d8fc02": "1804e1f4957a3c7e46e66769e1ed039d1c577328b7623826b926b4b4133fefd8",
+    "shards/683735d6-9c1a-4e10-b6c1-d868261ce40a": "3652c34630afd4a5884b4da24849e96ee7c6a5479fa69681be471bc9d10c941d",
+    "shards/bb221bb7-387e-498b-9d69-a2ea092e4436": "5e2bc886ce7f118cbc02af88e466cc0c82d5b65998496d93c26edd1a670056d5",
+    "shards/42b6bb1d-d2b2-48f8-86f7-80f19dddf995": "7459b9f1dfebcaf91f41928e458ae48580e471b537048351bf8d41757371627e",
+    "shards/232248d5-321b-48b9-9555-022a5cece27e": "b2e2cd288e6ec6252d0f63ac2bcd24ab2e8fd0d50d3820f8bd394ba0b2fab3d8",
+    "shards/b70556cb-68a3-4222-a04d-c586f6f0e1af": "aa24992d258ebcc084a4d8359bcd397e1cc13908b2750c0157705e88d2baae1f",
+    "shards/39f653e7-288f-4734-900d-34badcf130ae": "b7aff37b1e964bdc675023576e9aea7620be12a3251d87630a5a7d441a2e1726",
+    "shards/377acf91-64ba-4f74-abb5-5503c0eb3aea": "023dc9ceafb44058e1c3e6df883aaa9eeac60875b53a204a9b2f06c122bbc37f",
+    "shards/d4173cfa-c999-4f6e-b974-57dec4ba064a": "bcf483a4b947b1397f67e669e2707cfaf8d7d6861fd58fd21eb7d514093f2247",
+    "shards/9fc91fbb-3667-4d50-8cd4-b84b6eafda77": "5c074626559a0c4232fcd5363e060eead0a8f9cb80c4975f9bbaa39649de551b",
+    "shards/4e750789-4719-40f4-94b4-357bd3783b61": "9e4dcf244e83722503ac7bdf7bd2efb7e40e94694b6f21b34e853110be52b315",
+    "shards/e21d080c-b906-4aea-900d-ef09ba39a6d3": "35d69ce63485ca2ea91d8ee0ef373d9e8cf28841623bda13e67b1e1100046022",
+    "shards/eab9b64b-cc61-42e9-9dcb-9c0962c63a6f": "33caf5149fc08bfb80aa760b47381f44def90f7de1f791ef8321865a4d55b49c",
+    "shards/16416e42-92c3-4eed-be49-06bdf92eaef4": "c7d15b254f533862424ada8a14217f9f5db1a049dac129d01ff9506009990ccf",
+    "shards/44760c32-dcd2-4422-b960-b040c97254a0": "513eb24c040469f577da21b9988cca434edf4c1f5be7821ebd73297a06cf660a",
+    "single/ca4abbd9-b68f-4fd8-a150-69377a4874ab": "18cd7b71c42391b6135af09b9d7683fcc9739e26d9ccd7852cfa59b691a7795e"
+  },
+  "queries": [
+    {
+      "id": "0-wide",
+      "event": "E168",
+      "lo": 2730,
+      "hi": 146723,
+      "min_size": 0,
+      "frequency": "common"
+    },
+    {
+      "id": "0-narrow",
+      "event": "E168",
+      "lo": 149396,
+      "hi": 179993,
+      "min_size": 77,
+      "frequency": "common"
+    },
+    {
+      "id": "1-wide",
+      "event": "E62",
+      "lo": 1,
+      "hi": 143994,
+      "min_size": 0,
+      "frequency": "common"
+    },
+    {
+      "id": "1-narrow",
+      "event": "E62",
+      "lo": 103319,
+      "hi": 133916,
+      "min_size": 100,
+      "frequency": "common"
+    },
+    {
+      "id": "2-wide",
+      "event": "E216",
+      "lo": 12740,
+      "hi": 156733,
+      "min_size": 0,
+      "frequency": "middle"
+    },
+    {
+      "id": "2-narrow",
+      "event": "E216",
+      "lo": 63099,
+      "hi": 93696,
+      "min_size": 90,
+      "frequency": "middle"
+    },
+    {
+      "id": "3-wide",
+      "event": "E221",
+      "lo": 1,
+      "hi": 143994,
+      "min_size": 0,
+      "frequency": "middle"
+    },
+    {
+      "id": "3-narrow",
+      "event": "E221",
+      "lo": 1,
+      "hi": 30598,
+      "min_size": 203,
+      "frequency": "middle"
+    },
+    {
+      "id": "4-wide",
+      "event": "E39",
+      "lo": 1,
+      "hi": 143994,
+      "min_size": 0,
+      "frequency": "rare"
+    },
+    {
+      "id": "4-narrow",
+      "event": "E39",
+      "lo": 54480,
+      "hi": 85077,
+      "min_size": 179,
+      "frequency": "rare"
+    },
+    {
+      "id": "5-wide",
+      "event": "E77",
+      "lo": 1,
+      "hi": 143994,
+      "min_size": 0,
+      "frequency": "rare"
+    },
+    {
+      "id": "5-narrow",
+      "event": "E77",
+      "lo": 36992,
+      "hi": 67589,
+      "min_size": 54,
+      "frequency": "rare"
+    },
+    {
+      "id": "0-filtered",
+      "event": "E168",
+      "lo": 1,
+      "hi": 179993,
+      "min_size": 77,
+      "frequency": "common"
+    },
+    {
+      "id": "0-interior",
+      "event": "E168",
+      "lo": 22499,
+      "hi": 157493,
+      "min_size": 77,
+      "frequency": "common"
+    },
+    {
+      "id": "1-filtered",
+      "event": "E62",
+      "lo": 1,
+      "hi": 179993,
+      "min_size": 100,
+      "frequency": "common"
+    },
+    {
+      "id": "1-interior",
+      "event": "E62",
+      "lo": 22499,
+      "hi": 157493,
+      "min_size": 100,
+      "frequency": "common"
+    }
+  ],
+  "answers": {
+    "0-wide": 36007,
+    "0-narrow": 5027,
+    "1-wide": 13928,
+    "1-narrow": 1613,
+    "2-wide": 54,
+    "2-narrow": 13,
+    "3-wide": 53,
+    "3-narrow": 12,
+    "4-wide": 1,
+    "4-narrow": 1,
+    "5-wide": 1,
+    "5-narrow": 1,
+    "0-filtered": 28819,
+    "0-interior": 21126,
+    "1-filtered": 18140,
+    "1-interior": 13278
+  },
+  "validate_s": 0.025479734000043663,
+  "cpu": [
+    0
+  ],
+  "system": "6.18.33.2-microsoft-standard-WSL2",
+  "py": "3.12.3"
+}

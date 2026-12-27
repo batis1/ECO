@@ -1,0 +1,2 @@
+{"seq": 1, "tool": "rank_anomalies", "args": {"modality": "metrics", "top_k": 10}, "ok": true, "error": null, "result_chars": 536, "ms": 41600, "type": "tool_call"}
+{"seq": 2, "tool": "search_logs", "args": {"service": "redis", "limit": 2}, "ok": true, "error": null, "result_chars": 467, "ms": 377, "type": "tool_call"}

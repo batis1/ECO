@@ -1,0 +1,283 @@
+{
+  "dataset": "OpenSSH",
+  "n": 638947,
+  "source": "ed38c20d3bd775737be02b7ffa74dac33a9106488c777eab76e58c62b6b33420",
+  "binary": "0e93160258eb5e1e1c28f3e0ab8c7e0699b8cb835e36039c26fb510ce4556895",
+  "index_s": 0.16848567600007414,
+  "compress_s": 1.2140648349999879,
+  "json_bytes": 80663089,
+  "single_s": 0.6523522980000109,
+  "single_bytes": 2946849,
+  "shard_bytes": 2999899,
+  "index_bytes": 13122,
+  "seal": {
+    "index.json": "f2110891fdfc06b849483a8c466cb92b5af8c6e7131398488b945ab0ce4b475d",
+    "shards/c0977e28-a885-44db-b74e-81e4e11a9d0c": "958264b0d5a4fd42ebb5c3c44a5b181bfe8493b7d25113cd8659c4f1385fadc9",
+    "shards/930d0534-dd1a-4e2c-99ce-dfe35fb79d3e": "2c15bdbe03c770a5b42cfc9e1450d1590d66f9c1005a403d8206ad44de76d6f3",
+    "shards/d0fc165f-7259-459f-9611-945f8f59ab42": "ac6a12533230f6840d97c7fd794ed365aa55e54484c5f5dadadc7d4ac5591a8f",
+    "shards/210b2bcc-d181-4713-917d-39a413cd92c7": "00ca014a3eff516eb46930e0db8b7cfc8aaae22b3d986aeaec8d31c608a2bf9e",
+    "shards/4f75d9bf-96df-40b3-b67b-3f0cd2ec5e59": "72cc86f59d8d0704c114b2a15e56ad96b0d209adc4a91e13d42aa9eace311fe4",
+    "shards/8af03c94-7dca-43e0-9c2b-43327ff96ffe": "2d3bb1383fea00bf91bb4d4db913252c78e7aa48723690a48320eeb68845a038",
+    "shards/dd351021-5fe0-4834-b105-ee20b641e631": "b755a0a04c9dfede4595c46d5cbd99993f2ad86c1c15d41189599d334e334c58",
+    "shards/2c357607-79f5-46b7-bc98-a9fa24ab112f": "440907886d5cf9bb2f6a96542685f9453378c6931df38d07315d7d617d8539d7",
+    "shards/2b10cec4-88ae-48ac-9e59-4d80fc01f13b": "24ae5ea32cec2ac234e13e78b04cdca3ec4be63b78e1a3388948475fdcb0e851",
+    "shards/0ac70e2d-7d08-4fdb-bae5-181d11a4d3d3": "0621b15f0880ac4f2672bbbd3a3abe442ccec94d2bc5af6d1227a0b9b375782b",
+    "shards/c04b1a07-3de0-49c3-86c9-5defd463a0c9": "70bf1e9f8f2b6a35dd23f6bd82a04537e2747653b4970a0eabff7a845ae926a6",
+    "shards/69ce12c2-969b-479e-8ef9-c5b689faeb83": "2e406e305375b548d22f274528556d349cde708d6d14f5b3a41ad8e79578c589",
+    "shards/cba0abba-1f29-4a57-b042-df711eac6aa9": "ecf1e50db2778f5efba30964a01d940a73f65fb9aef6d28f43e12fa5de05807b",
+    "shards/172dd2e9-296b-443c-baf2-9de69efb8d71": "698590f841eaa7de2637cf461be4f5134f3352f4e9b719beb0a69c6227401eb3",
+    "shards/28cc6ecf-81b0-4d5d-8dec-d282ea3666cd": "5d815efd58810fc6e9446392ad4a9f188e0fd5df898a4540b792aadfb54f4604",
+    "shards/647a0357-d9fe-42d6-a75f-a6a8a6aaa876": "898ae81af80a4f6fc9063c0a12ee25bb55602dceffcb026c366359d8d1932a44",
+    "single/5f71ead8-5e55-45cd-a931-d3ff63ccb48f": "711711dd3c706f89625fed848e881f5beb6ec988419f4a1c8b6b286b37d834e7"
+  },
+  "queries": [
+    {
+      "id": "r0",
+      "event": "E26",
+      "lo": 287789,
+      "hi": 294177,
+      "min_size": 0,
+      "frequency": "occurrence",
+      "width": 0.01
+    },
+    {
+      "id": "r1",
+      "event": "E8",
+      "lo": 462277,
+      "hi": 622012,
+      "min_size": 0,
+      "frequency": "occurrence",
+      "width": 0.25
+    },
+    {
+      "id": "r2",
+      "event": "E33",
+      "lo": 88733,
+      "hi": 408205,
+      "min_size": 0,
+      "frequency": "occurrence",
+      "width": 0.5
+    },
+    {
+      "id": "r3",
+      "event": "E36",
+      "lo": 1,
+      "hi": 638947,
+      "min_size": 0,
+      "frequency": "occurrence",
+      "width": 1.0
+    },
+    {
+      "id": "r4",
+      "event": "E33",
+      "lo": 188100,
+      "hi": 194488,
+      "min_size": 60,
+      "frequency": "occurrence",
+      "width": 0.01
+    },
+    {
+      "id": "r5",
+      "event": "E25",
+      "lo": 243857,
+      "hi": 403592,
+      "min_size": 71,
+      "frequency": "occurrence",
+      "width": 0.25
+    },
+    {
+      "id": "r6",
+      "event": "E8",
+      "lo": 238989,
+      "hi": 558461,
+      "min_size": 101,
+      "frequency": "occurrence",
+      "width": 0.5
+    },
+    {
+      "id": "r7",
+      "event": "E36",
+      "lo": 1,
+      "hi": 638947,
+      "min_size": 46,
+      "frequency": "occurrence",
+      "width": 1.0
+    },
+    {
+      "id": "r8",
+      "event": "E26",
+      "lo": 392457,
+      "hi": 398845,
+      "min_size": 0,
+      "frequency": "occurrence",
+      "width": 0.01
+    },
+    {
+      "id": "r9",
+      "event": "E7",
+      "lo": 17296,
+      "hi": 177031,
+      "min_size": 0,
+      "frequency": "occurrence",
+      "width": 0.25
+    },
+    {
+      "id": "r10",
+      "event": "E15",
+      "lo": 167570,
+      "hi": 487042,
+      "min_size": 0,
+      "frequency": "occurrence",
+      "width": 0.5
+    },
+    {
+      "id": "r11",
+      "event": "E36",
+      "lo": 1,
+      "hi": 638947,
+      "min_size": 0,
+      "frequency": "occurrence",
+      "width": 1.0
+    },
+    {
+      "id": "r12",
+      "event": "E2",
+      "lo": 58800,
+      "hi": 65188,
+      "min_size": 111,
+      "frequency": "occurrence",
+      "width": 0.01
+    },
+    {
+      "id": "r13",
+      "event": "E36",
+      "lo": 17067,
+      "hi": 176802,
+      "min_size": 44,
+      "frequency": "occurrence",
+      "width": 0.25
+    },
+    {
+      "id": "r14",
+      "event": "E2",
+      "lo": 221856,
+      "hi": 541328,
+      "min_size": 112,
+      "frequency": "occurrence",
+      "width": 0.5
+    },
+    {
+      "id": "r15",
+      "event": "E25",
+      "lo": 1,
+      "hi": 638947,
+      "min_size": 73,
+      "frequency": "occurrence",
+      "width": 1.0
+    },
+    {
+      "id": "r16",
+      "event": "E8",
+      "lo": 521979,
+      "hi": 528367,
+      "min_size": 0,
+      "frequency": "occurrence",
+      "width": 0.01
+    },
+    {
+      "id": "r17",
+      "event": "E33",
+      "lo": 25354,
+      "hi": 185089,
+      "min_size": 0,
+      "frequency": "occurrence",
+      "width": 0.25
+    },
+    {
+      "id": "r18",
+      "event": "E2",
+      "lo": 186922,
+      "hi": 506394,
+      "min_size": 0,
+      "frequency": "occurrence",
+      "width": 0.5
+    },
+    {
+      "id": "r19",
+      "event": "E19",
+      "lo": 1,
+      "hi": 638947,
+      "min_size": 0,
+      "frequency": "occurrence",
+      "width": 1.0
+    },
+    {
+      "id": "r20",
+      "event": "E38",
+      "lo": 213435,
+      "hi": 219823,
+      "min_size": 38,
+      "frequency": "occurrence",
+      "width": 0.01
+    },
+    {
+      "id": "r21",
+      "event": "E2",
+      "lo": 183346,
+      "hi": 343081,
+      "min_size": 110,
+      "frequency": "occurrence",
+      "width": 0.25
+    },
+    {
+      "id": "r22",
+      "event": "E36",
+      "lo": 39071,
+      "hi": 358543,
+      "min_size": 46,
+      "frequency": "occurrence",
+      "width": 0.5
+    },
+    {
+      "id": "r23",
+      "event": "E2",
+      "lo": 1,
+      "hi": 638947,
+      "min_size": 108,
+      "frequency": "occurrence",
+      "width": 1.0
+    }
+  ],
+  "answers": {
+    "r0": 765,
+    "r1": 19707,
+    "r2": 67797,
+    "r3": 68958,
+    "r4": 1955,
+    "r5": 3889,
+    "r6": 26813,
+    "r7": 36864,
+    "r8": 548,
+    "r9": 1072,
+    "r10": 16735,
+    "r11": 68958,
+    "r12": 1739,
+    "r13": 29687,
+    "r14": 44771,
+    "r15": 13815,
+    "r16": 1039,
+    "r17": 45565,
+    "r18": 66458,
+    "r19": 14581,
+    "r20": 504,
+    "r21": 29202,
+    "r22": 27451,
+    "r23": 140701
+  },
+  "validate_s": 0.02348062500004744,
+  "cpu": [
+    0
+  ],
+  "system": "6.18.33.2-microsoft-standard-WSL2",
+  "py": "3.12.3"
+}

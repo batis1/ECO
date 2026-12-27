@@ -1,0 +1,12 @@
+diff --git a/components/core/src/clp_s/CMakeLists.txt b/components/core/src/clp_s/CMakeLists.txt
+--- a/components/core/src/clp_s/CMakeLists.txt
++++ b/components/core/src/clp_s/CMakeLists.txt
+@@ -363,6 +363,8 @@
+         archive_constants.hpp
+         ArchiveReader.cpp
+         ArchiveReader.hpp
++        Triage.cpp
++        Triage.hpp
+         ArchiveReaderAdaptor.cpp
+         ArchiveReaderAdaptor.hpp
+         BufferViewReader.hpp

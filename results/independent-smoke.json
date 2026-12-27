@@ -1,0 +1,84 @@
+{
+  "type": "synthetic-integration-smoke",
+  "input_sha256": "b5abf2b44e629fa491e0bf1dc4ed66c258cdd07607a9a6b002a1d0fe1655fbb4",
+  "clp_s_sha256": "0e93160258eb5e1e1c28f3e0ab8c7e0699b8cb835e36039c26fb510ce4556895",
+  "input_rows": 8,
+  "features": [
+    "timeout",
+    "dequeue",
+    "ack"
+  ],
+  "expected": [
+    3,
+    2,
+    1
+  ],
+  "device_bytes_read": null,
+  "cache_regime": "uncontrolled",
+  "compress": {
+    "wall_ns": 268954782,
+    "child_cpu_s": 0.030907,
+    "stdout_bytes": 0
+  },
+  "archive_file_bytes": 808,
+  "fused": {
+    "wall_ns": 576100032,
+    "child_cpu_s": 0.030356,
+    "stdout_bytes": 116,
+    "counts": [
+      3,
+      2,
+      1
+    ]
+  },
+  "project_all": {
+    "wall_ns": 481453374,
+    "child_cpu_s": 0.033402,
+    "stdout_bytes": 137,
+    "counts": [
+      3,
+      2,
+      1
+    ]
+  },
+  "separate_counts": [
+    {
+      "wall_ns": 231639752,
+      "child_cpu_s": 0.036709,
+      "stdout_bytes": 64,
+      "count": 3
+    },
+    {
+      "wall_ns": 503194632,
+      "child_cpu_s": 0.038191,
+      "stdout_bytes": 64,
+      "count": 2
+    },
+    {
+      "wall_ns": 401489425,
+      "child_cpu_s": 0.035774,
+      "stdout_bytes": 64,
+      "count": 1
+    }
+  ],
+  "rust": {
+    "wall_ns": 208006894,
+    "child_cpu_s": 0.036488,
+    "stdout_bytes": 138,
+    "output": {
+      "counts": [
+        3,
+        2,
+        1
+      ],
+      "features": [
+        "timeout",
+        "dequeue",
+        "ack"
+      ],
+      "strategy": "fused-or-projection",
+      "wall_ns_including_child_and_reduce": 187808781
+    },
+    "binary_sha256": "2d1679272f9e6de6e5fbaf91133bc9207bd54abf6bc3c0ff014fee87d87163db"
+  }
+}

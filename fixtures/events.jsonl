@@ -1,0 +1,8 @@
+{"ts":100,"service":"gateway","event":"timeout"}
+{"ts":101,"service":"worker","event":"dequeue"}
+{"ts":102,"service":"worker","event":"ack"}
+{"ts":103,"service":"worker","event":"dequeue"}
+{"ts":104,"service":"gateway","event":"timeout"}
+{"ts":105,"service":"gateway","event":"timeout"}
+{"ts":106,"service":"catalog","event":"ready"}
+{"ts":107,"service":"catalog","message":"event field absent"}

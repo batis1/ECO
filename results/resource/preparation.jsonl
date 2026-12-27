@@ -1,0 +1,7 @@
+{"layout": "high-case", "full_compute_ms": 4073.868551, "incremental_ms": [1037.207124, 1190.728207, 917.326007, 1019.282032], "summary_bytes": 2015}
+{"layout": "high-mixed", "full_compute_ms": 3904.442277, "incremental_ms": [952.167906, 1133.553866, 979.351698, 1204.839664], "summary_bytes": 2015}
+{"layout": "near-case", "full_compute_ms": 3052.131496, "incremental_ms": [920.782066, 907.959356, 780.532019, 814.391159], "summary_bytes": 2015}
+{"layout": "near-eight", "full_compute_ms": 3055.031786, "incremental_ms": [406.147916, 429.038681, 406.186726, 432.777131, 413.506371, 434.487706, 407.33962, 433.597096], "summary_bytes": 2015}
+{"layout": "near-mixed", "full_compute_ms": 3260.109288, "incremental_ms": [894.41008, 947.406433, 812.142967, 880.609007], "summary_bytes": 2015}
+{"layout": "near-service", "full_compute_ms": 3345.148222, "incremental_ms": [994.354735, 691.504346, 1112.881059, 785.15496], "summary_bytes": 2015}
+{"layout": "small-mixed", "full_compute_ms": 1122.321938, "incremental_ms": [287.449975, 296.892721, 301.98014, 293.355442], "summary_bytes": 2015}

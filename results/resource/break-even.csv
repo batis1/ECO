@@ -1,0 +1,8 @@
+layout,batch_ms,lookup_ms,build_ms,break_even_batches
+high-case,,85.588413,,
+high-mixed,,70.754549,,
+near-case,,53.681557,,
+near-eight,,63.822914,,
+near-mixed,,83.308735,,
+near-service,,53.304434,,
+small-mixed,326.836208,58.347638,1023.62676,4.0

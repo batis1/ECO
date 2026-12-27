@@ -1,0 +1,106 @@
+[
+  {
+    "case": "i2",
+    "split": "val",
+    "truth": "emailservice",
+    "guess": "cartservice",
+    "vector": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "probabilities": {
+      "adservice": 0.14285714285714285,
+      "cartservice": 0.2857142857142857,
+      "checkoutservice": 0.14285714285714285,
+      "emailservice": 0.14285714285714285,
+      "frontend": 0.14285714285714285,
+      "paymentservice": 0.14285714285714285
+    },
+    "confidence": 0.2857142857142857,
+    "correct": false,
+    "brier": 0.8979591836734696,
+    "logloss": 1.9459101490553135
+  },
+  {
+    "case": "i3",
+    "split": "val",
+    "truth": "adservice",
+    "guess": "adservice",
+    "vector": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "probabilities": {
+      "adservice": 0.2857142857142857,
+      "cartservice": 0.14285714285714285,
+      "checkoutservice": 0.14285714285714285,
+      "emailservice": 0.14285714285714285,
+      "frontend": 0.14285714285714285,
+      "paymentservice": 0.14285714285714285
+    },
+    "confidence": 0.2857142857142857,
+    "correct": true,
+    "brier": 0.6122448979591838,
+    "logloss": 1.252762968495368
+  },
+  {
+    "case": "i4",
+    "split": "test",
+    "truth": "emailservice",
+    "guess": "cartservice",
+    "vector": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "probabilities": {
+      "adservice": 0.14285714285714285,
+      "cartservice": 0.2857142857142857,
+      "checkoutservice": 0.14285714285714285,
+      "emailservice": 0.14285714285714285,
+      "frontend": 0.14285714285714285,
+      "paymentservice": 0.14285714285714285
+    },
+    "confidence": 0.2857142857142857,
+    "correct": false,
+    "brier": 0.8979591836734696,
+    "logloss": 1.9459101490553135
+  },
+  {
+    "case": "i5",
+    "split": "test",
+    "truth": "cartservice",
+    "guess": "cartservice",
+    "vector": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "probabilities": {
+      "adservice": 0.14285714285714285,
+      "cartservice": 0.2857142857142857,
+      "checkoutservice": 0.14285714285714285,
+      "emailservice": 0.14285714285714285,
+      "frontend": 0.14285714285714285,
+      "paymentservice": 0.14285714285714285
+    },
+    "confidence": 0.2857142857142857,
+    "correct": true,
+    "brier": 0.6122448979591838,
+    "logloss": 1.252762968495368
+  }
+]

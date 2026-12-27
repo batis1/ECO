@@ -1,0 +1,32 @@
+{
+  "rule": {
+    "full_at": 0.5,
+    "scope_one": true,
+    "train_us": 95490.989
+  },
+  "code": {
+    "optimizer.py": "6b61187531a919b7946f34b433717f7efd60ecf317af764de0b138219a45364f",
+    "benchmark.py": "c38671aaa75cb3301d3805cdbcd6da2c9d5e01f2052fe6453b99201bdb34253a",
+    "prepare.py": "7a3126daf21c8e882bc2d70b3a99b887e1a78b3e60107670cc5665a55702d586",
+    "workload.py": "c3ad053b15b314f2a5c206b1914858e83824f6723bcb13aadc43dc4b1b0f3e50",
+    "fetch.py": "36316a1b2154cd8dc98e06c19345f5e7f0a425d1e0d5eb0c7f19e7030f14550f"
+  },
+  "training": "Hadoop",
+  "test": [
+    "OpenStack",
+    "HPC",
+    "Zookeeper",
+    "HealthApp",
+    "Mac",
+    "OpenSSH"
+  ],
+  "queries": {
+    "Hadoop": "47aa1f4a964df61b13792bf187a1c8b3f0ea1c16a9f4b71c18c314fd33c6099c",
+    "OpenStack": "490313b7ff7cbfd3aeca81166d935884457e15d6973de18b7379e922414a2565",
+    "HPC": "54490aadf84d44c7046e516d9c48351634e2b9bbf28623093182f6f96da1201f",
+    "Zookeeper": "089b2d27ae00ef8c53ce3ee51c1a5cbe65974dc797976d4aa72ea7439e58faeb",
+    "HealthApp": "af9d42c8adc287e917faef5a21e1506152e64f2745beeb244c2478f0b32c96a9",
+    "Mac": "7a74c016b0cfc7b6c9ecd80a40386e67325c8c21db559f31eb7c7aff7d9bfeb4",
+    "OpenSSH": "82364c174543c04dd713c49ea88c85d5278cec75d1f5105e93a38a3b796eee65"
+  }
+}

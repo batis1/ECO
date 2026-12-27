@@ -1,0 +1,1981 @@
+{
+  "checks": [
+    "two archives, duplicates/null/missing, [1,3): [2, 0]",
+    "two archives, duplicates/null/missing, [2,3): [0, 0]",
+    "two archives, duplicates/null/missing, [0,0): [0, 0]",
+    "two archives, duplicates/null/missing, [-5,10): [4, 0]",
+    "invalid KQL fails",
+    "stale summary key rejected",
+    "valid prefix followed by producer failure discarded",
+    "truncated projected JSON rejected",
+    "missing archive file rejected before query",
+    "blinded decisions on 5 isolated executions",
+    "identical observable rows under two distinct hidden faults"
+  ],
+  "controlled": [
+    {
+      "task": {
+        "case_id": "c09",
+        "counts": {
+          "timeout": 1,
+          "early_dequeue": 0,
+          "late_dequeue": 1
+        }
+      },
+      "prediction": {
+        "case_id": "c09",
+        "ranks": [
+          "worker"
+        ],
+        "reasoning": "worker",
+        "model": "archive-triage/fixture-rule-v1"
+      },
+      "trajectory": [
+        {
+          "type": "tool_call",
+          "tool": "clp_count",
+          "args": {
+            "message": "timeout",
+            "start": 0,
+            "end": 7
+          },
+          "count": 1,
+          "ms": 8.350798
+        },
+        {
+          "type": "tool_call",
+          "tool": "clp_count",
+          "args": {
+            "message": "dequeue",
+            "start": 0,
+            "end": 3
+          },
+          "count": 0,
+          "ms": 7.919578
+        },
+        {
+          "type": "tool_call",
+          "tool": "clp_count",
+          "args": {
+            "message": "dequeue",
+            "start": 3,
+            "end": 7
+          },
+          "count": 1,
+          "ms": 7.084501
+        }
+      ],
+      "observations": [
+        {
+          "timestamp": 0,
+          "container_name": "dispatcher",
+          "message": "dispatch"
+        },
+        {
+          "timestamp": 0,
+          "container_name": "queue",
+          "message": "ready"
+        },
+        {
+          "timestamp": 0,
+          "container_name": "worker",
+          "message": "background_work"
+        },
+        {
+          "timestamp": 1,
+          "container_name": "worker",
+          "message": "background_work"
+        },
+        {
+          "timestamp": 2,
+          "container_name": "gateway",
+          "message": "timeout"
+        },
+        {
+          "timestamp": 2,
+          "container_name": "worker",
+          "message": "background_work"
+        },
+        {
+          "timestamp": 3,
+          "container_name": "worker",
+          "message": "background_work"
+        },
+        {
+          "timestamp": 4,
+          "container_name": "worker",
+          "message": "dequeue"
+        },
+        {
+          "timestamp": 4,
+          "container_name": "worker",
+          "message": "ack"
+        }
+      ],
+      "truth": {
+        "saturated": true,
+        "delayed": false,
+        "gap": false,
+        "transitions": [
+          {
+            "timestamp": 0,
+            "container_name": "dispatcher",
+            "message": "dispatch"
+          },
+          {
+            "timestamp": 0,
+            "container_name": "queue",
+            "message": "ready"
+          },
+          {
+            "timestamp": 0,
+            "container_name": "worker",
+            "message": "background_work"
+          },
+          {
+            "timestamp": 1,
+            "container_name": "worker",
+            "message": "background_work"
+          },
+          {
+            "timestamp": 2,
+            "container_name": "gateway",
+            "message": "timeout"
+          },
+          {
+            "timestamp": 2,
+            "container_name": "worker",
+            "message": "background_work"
+          },
+          {
+            "timestamp": 3,
+            "container_name": "worker",
+            "message": "background_work"
+          },
+          {
+            "timestamp": 4,
+            "container_name": "worker",
+            "message": "dequeue"
+          },
+          {
+            "timestamp": 4,
+            "container_name": "worker",
+            "message": "ack"
+          }
+        ],
+        "state_journal": [
+          {
+            "tick": 0,
+            "role": "gateway",
+            "state": {
+              "queued": [],
+              "outbound": [
+                "job"
+              ],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 0,
+            "role": "dispatcher",
+            "state": {
+              "queued": [],
+              "outbound": [
+                "job"
+              ],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 0,
+            "role": "queue",
+            "state": {
+              "queued": [],
+              "outbound": [
+                "job"
+              ],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 0,
+            "role": "worker",
+            "state": {
+              "queued": [
+                null,
+                null,
+                null,
+                "job"
+              ],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 1,
+            "role": "gateway",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 1,
+            "role": "dispatcher",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 1,
+            "role": "queue",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 1,
+            "role": "worker",
+            "state": {
+              "queued": [
+                null,
+                null,
+                "job"
+              ],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 2,
+            "role": "gateway",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 2,
+            "role": "dispatcher",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 2,
+            "role": "queue",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 2,
+            "role": "worker",
+            "state": {
+              "queued": [
+                null,
+                "job"
+              ],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 3,
+            "role": "gateway",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 3,
+            "role": "dispatcher",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 3,
+            "role": "queue",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 3,
+            "role": "worker",
+            "state": {
+              "queued": [
+                "job"
+              ],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 4,
+            "role": "gateway",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 4,
+            "role": "dispatcher",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 4,
+            "role": "queue",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 4,
+            "role": "worker",
+            "state": {
+              "queued": [],
+              "outbound": [
+                "job"
+              ],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 5,
+            "role": "gateway",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 5,
+            "role": "dispatcher",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 5,
+            "role": "queue",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 5,
+            "role": "worker",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 6,
+            "role": "gateway",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 6,
+            "role": "dispatcher",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 6,
+            "role": "queue",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 6,
+            "role": "worker",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          }
+        ]
+      }
+    },
+    {
+      "task": {
+        "case_id": "c36",
+        "counts": {
+          "timeout": 1,
+          "early_dequeue": 0,
+          "late_dequeue": 0
+        }
+      },
+      "prediction": {
+        "case_id": "c36",
+        "ranks": [],
+        "reasoning": "abstain",
+        "model": "archive-triage/fixture-rule-v1"
+      },
+      "trajectory": [
+        {
+          "type": "tool_call",
+          "tool": "clp_count",
+          "args": {
+            "message": "timeout",
+            "start": 0,
+            "end": 7
+          },
+          "count": 1,
+          "ms": 6.50314
+        },
+        {
+          "type": "tool_call",
+          "tool": "clp_count",
+          "args": {
+            "message": "dequeue",
+            "start": 0,
+            "end": 3
+          },
+          "count": 0,
+          "ms": 6.08112
+        },
+        {
+          "type": "tool_call",
+          "tool": "clp_count",
+          "args": {
+            "message": "dequeue",
+            "start": 3,
+            "end": 7
+          },
+          "count": 0,
+          "ms": 6.424298
+        }
+      ],
+      "observations": [
+        {
+          "timestamp": 0,
+          "container_name": "dispatcher",
+          "message": "dispatch"
+        },
+        {
+          "timestamp": 0,
+          "container_name": "queue",
+          "message": "ready"
+        },
+        {
+          "timestamp": 2,
+          "container_name": "gateway",
+          "message": "timeout"
+        }
+      ],
+      "truth": {
+        "saturated": false,
+        "delayed": true,
+        "gap": true,
+        "transitions": [
+          {
+            "timestamp": 0,
+            "container_name": "dispatcher",
+            "message": "dispatch"
+          },
+          {
+            "timestamp": 0,
+            "container_name": "queue",
+            "message": "ready"
+          },
+          {
+            "timestamp": 0,
+            "container_name": "worker",
+            "message": "dequeue"
+          },
+          {
+            "timestamp": 2,
+            "container_name": "gateway",
+            "message": "timeout"
+          },
+          {
+            "timestamp": 4,
+            "container_name": "worker",
+            "message": "ack"
+          }
+        ],
+        "state_journal": [
+          {
+            "tick": 0,
+            "role": "gateway",
+            "state": {
+              "queued": [],
+              "outbound": [
+                "job"
+              ],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 0,
+            "role": "dispatcher",
+            "state": {
+              "queued": [],
+              "outbound": [
+                "job"
+              ],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 0,
+            "role": "queue",
+            "state": {
+              "queued": [],
+              "outbound": [
+                "job"
+              ],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 0,
+            "role": "worker",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": [
+                [
+                  4,
+                  "job"
+                ]
+              ]
+            }
+          },
+          {
+            "tick": 1,
+            "role": "gateway",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 1,
+            "role": "dispatcher",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 1,
+            "role": "queue",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 1,
+            "role": "worker",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": [
+                [
+                  4,
+                  "job"
+                ]
+              ]
+            }
+          },
+          {
+            "tick": 2,
+            "role": "gateway",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 2,
+            "role": "dispatcher",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 2,
+            "role": "queue",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 2,
+            "role": "worker",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": [
+                [
+                  4,
+                  "job"
+                ]
+              ]
+            }
+          },
+          {
+            "tick": 3,
+            "role": "gateway",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 3,
+            "role": "dispatcher",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 3,
+            "role": "queue",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 3,
+            "role": "worker",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": [
+                [
+                  4,
+                  "job"
+                ]
+              ]
+            }
+          },
+          {
+            "tick": 4,
+            "role": "gateway",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 4,
+            "role": "dispatcher",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 4,
+            "role": "queue",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 4,
+            "role": "worker",
+            "state": {
+              "queued": [],
+              "outbound": [
+                "job"
+              ],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 5,
+            "role": "gateway",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 5,
+            "role": "dispatcher",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 5,
+            "role": "queue",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 5,
+            "role": "worker",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 6,
+            "role": "gateway",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 6,
+            "role": "dispatcher",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 6,
+            "role": "queue",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 6,
+            "role": "worker",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          }
+        ]
+      }
+    },
+    {
+      "task": {
+        "case_id": "c52",
+        "counts": {
+          "timeout": 1,
+          "early_dequeue": 0,
+          "late_dequeue": 0
+        }
+      },
+      "prediction": {
+        "case_id": "c52",
+        "ranks": [],
+        "reasoning": "abstain",
+        "model": "archive-triage/fixture-rule-v1"
+      },
+      "trajectory": [
+        {
+          "type": "tool_call",
+          "tool": "clp_count",
+          "args": {
+            "message": "timeout",
+            "start": 0,
+            "end": 7
+          },
+          "count": 1,
+          "ms": 6.220246
+        },
+        {
+          "type": "tool_call",
+          "tool": "clp_count",
+          "args": {
+            "message": "dequeue",
+            "start": 0,
+            "end": 3
+          },
+          "count": 0,
+          "ms": 7.223763
+        },
+        {
+          "type": "tool_call",
+          "tool": "clp_count",
+          "args": {
+            "message": "dequeue",
+            "start": 3,
+            "end": 7
+          },
+          "count": 0,
+          "ms": 6.068091
+        }
+      ],
+      "observations": [
+        {
+          "timestamp": 0,
+          "container_name": "dispatcher",
+          "message": "dispatch"
+        },
+        {
+          "timestamp": 0,
+          "container_name": "queue",
+          "message": "ready"
+        },
+        {
+          "timestamp": 2,
+          "container_name": "gateway",
+          "message": "timeout"
+        }
+      ],
+      "truth": {
+        "saturated": true,
+        "delayed": false,
+        "gap": true,
+        "transitions": [
+          {
+            "timestamp": 0,
+            "container_name": "dispatcher",
+            "message": "dispatch"
+          },
+          {
+            "timestamp": 0,
+            "container_name": "queue",
+            "message": "ready"
+          },
+          {
+            "timestamp": 0,
+            "container_name": "worker",
+            "message": "background_work"
+          },
+          {
+            "timestamp": 1,
+            "container_name": "worker",
+            "message": "background_work"
+          },
+          {
+            "timestamp": 2,
+            "container_name": "gateway",
+            "message": "timeout"
+          },
+          {
+            "timestamp": 2,
+            "container_name": "worker",
+            "message": "background_work"
+          },
+          {
+            "timestamp": 3,
+            "container_name": "worker",
+            "message": "background_work"
+          },
+          {
+            "timestamp": 4,
+            "container_name": "worker",
+            "message": "dequeue"
+          },
+          {
+            "timestamp": 4,
+            "container_name": "worker",
+            "message": "ack"
+          }
+        ],
+        "state_journal": [
+          {
+            "tick": 0,
+            "role": "gateway",
+            "state": {
+              "queued": [],
+              "outbound": [
+                "job"
+              ],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 0,
+            "role": "dispatcher",
+            "state": {
+              "queued": [],
+              "outbound": [
+                "job"
+              ],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 0,
+            "role": "queue",
+            "state": {
+              "queued": [],
+              "outbound": [
+                "job"
+              ],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 0,
+            "role": "worker",
+            "state": {
+              "queued": [
+                null,
+                null,
+                null,
+                "job"
+              ],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 1,
+            "role": "gateway",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 1,
+            "role": "dispatcher",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 1,
+            "role": "queue",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 1,
+            "role": "worker",
+            "state": {
+              "queued": [
+                null,
+                null,
+                "job"
+              ],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 2,
+            "role": "gateway",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 2,
+            "role": "dispatcher",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 2,
+            "role": "queue",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 2,
+            "role": "worker",
+            "state": {
+              "queued": [
+                null,
+                "job"
+              ],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 3,
+            "role": "gateway",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 3,
+            "role": "dispatcher",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 3,
+            "role": "queue",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 3,
+            "role": "worker",
+            "state": {
+              "queued": [
+                "job"
+              ],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 4,
+            "role": "gateway",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 4,
+            "role": "dispatcher",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 4,
+            "role": "queue",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 4,
+            "role": "worker",
+            "state": {
+              "queued": [],
+              "outbound": [
+                "job"
+              ],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 5,
+            "role": "gateway",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 5,
+            "role": "dispatcher",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 5,
+            "role": "queue",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 5,
+            "role": "worker",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 6,
+            "role": "gateway",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 6,
+            "role": "dispatcher",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 6,
+            "role": "queue",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 6,
+            "role": "worker",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          }
+        ]
+      }
+    },
+    {
+      "task": {
+        "case_id": "c71",
+        "counts": {
+          "timeout": 0,
+          "early_dequeue": 1,
+          "late_dequeue": 0
+        }
+      },
+      "prediction": {
+        "case_id": "c71",
+        "ranks": [
+          "healthy"
+        ],
+        "reasoning": "healthy",
+        "model": "archive-triage/fixture-rule-v1"
+      },
+      "trajectory": [
+        {
+          "type": "tool_call",
+          "tool": "clp_count",
+          "args": {
+            "message": "timeout",
+            "start": 0,
+            "end": 7
+          },
+          "count": 0,
+          "ms": 6.138455
+        },
+        {
+          "type": "tool_call",
+          "tool": "clp_count",
+          "args": {
+            "message": "dequeue",
+            "start": 0,
+            "end": 3
+          },
+          "count": 1,
+          "ms": 5.917173
+        },
+        {
+          "type": "tool_call",
+          "tool": "clp_count",
+          "args": {
+            "message": "dequeue",
+            "start": 3,
+            "end": 7
+          },
+          "count": 0,
+          "ms": 5.674484
+        }
+      ],
+      "observations": [
+        {
+          "timestamp": 0,
+          "container_name": "dispatcher",
+          "message": "dispatch"
+        },
+        {
+          "timestamp": 0,
+          "container_name": "queue",
+          "message": "ready"
+        },
+        {
+          "timestamp": 0,
+          "container_name": "worker",
+          "message": "dequeue"
+        },
+        {
+          "timestamp": 0,
+          "container_name": "worker",
+          "message": "ack"
+        }
+      ],
+      "truth": {
+        "saturated": false,
+        "delayed": false,
+        "gap": false,
+        "transitions": [
+          {
+            "timestamp": 0,
+            "container_name": "dispatcher",
+            "message": "dispatch"
+          },
+          {
+            "timestamp": 0,
+            "container_name": "queue",
+            "message": "ready"
+          },
+          {
+            "timestamp": 0,
+            "container_name": "worker",
+            "message": "dequeue"
+          },
+          {
+            "timestamp": 0,
+            "container_name": "worker",
+            "message": "ack"
+          }
+        ],
+        "state_journal": [
+          {
+            "tick": 0,
+            "role": "gateway",
+            "state": {
+              "queued": [],
+              "outbound": [
+                "job"
+              ],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 0,
+            "role": "dispatcher",
+            "state": {
+              "queued": [],
+              "outbound": [
+                "job"
+              ],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 0,
+            "role": "queue",
+            "state": {
+              "queued": [],
+              "outbound": [
+                "job"
+              ],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 0,
+            "role": "worker",
+            "state": {
+              "queued": [],
+              "outbound": [
+                "job"
+              ],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 1,
+            "role": "gateway",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 1,
+            "role": "dispatcher",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 1,
+            "role": "queue",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 1,
+            "role": "worker",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 2,
+            "role": "gateway",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 2,
+            "role": "dispatcher",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 2,
+            "role": "queue",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 2,
+            "role": "worker",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 3,
+            "role": "gateway",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 3,
+            "role": "dispatcher",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 3,
+            "role": "queue",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 3,
+            "role": "worker",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 4,
+            "role": "gateway",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 4,
+            "role": "dispatcher",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 4,
+            "role": "queue",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 4,
+            "role": "worker",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 5,
+            "role": "gateway",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 5,
+            "role": "dispatcher",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 5,
+            "role": "queue",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 5,
+            "role": "worker",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 6,
+            "role": "gateway",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 6,
+            "role": "dispatcher",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 6,
+            "role": "queue",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 6,
+            "role": "worker",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          }
+        ]
+      }
+    },
+    {
+      "task": {
+        "case_id": "c84",
+        "counts": {
+          "timeout": 1,
+          "early_dequeue": 1,
+          "late_dequeue": 0
+        }
+      },
+      "prediction": {
+        "case_id": "c84",
+        "ranks": [
+          "acknowledgment"
+        ],
+        "reasoning": "acknowledgment",
+        "model": "archive-triage/fixture-rule-v1"
+      },
+      "trajectory": [
+        {
+          "type": "tool_call",
+          "tool": "clp_count",
+          "args": {
+            "message": "timeout",
+            "start": 0,
+            "end": 7
+          },
+          "count": 1,
+          "ms": 6.465284
+        },
+        {
+          "type": "tool_call",
+          "tool": "clp_count",
+          "args": {
+            "message": "dequeue",
+            "start": 0,
+            "end": 3
+          },
+          "count": 1,
+          "ms": 5.976393
+        },
+        {
+          "type": "tool_call",
+          "tool": "clp_count",
+          "args": {
+            "message": "dequeue",
+            "start": 3,
+            "end": 7
+          },
+          "count": 0,
+          "ms": 6.068793
+        }
+      ],
+      "observations": [
+        {
+          "timestamp": 0,
+          "container_name": "dispatcher",
+          "message": "dispatch"
+        },
+        {
+          "timestamp": 0,
+          "container_name": "queue",
+          "message": "ready"
+        },
+        {
+          "timestamp": 0,
+          "container_name": "worker",
+          "message": "dequeue"
+        },
+        {
+          "timestamp": 2,
+          "container_name": "gateway",
+          "message": "timeout"
+        },
+        {
+          "timestamp": 4,
+          "container_name": "worker",
+          "message": "ack"
+        }
+      ],
+      "truth": {
+        "saturated": false,
+        "delayed": true,
+        "gap": false,
+        "transitions": [
+          {
+            "timestamp": 0,
+            "container_name": "dispatcher",
+            "message": "dispatch"
+          },
+          {
+            "timestamp": 0,
+            "container_name": "queue",
+            "message": "ready"
+          },
+          {
+            "timestamp": 0,
+            "container_name": "worker",
+            "message": "dequeue"
+          },
+          {
+            "timestamp": 2,
+            "container_name": "gateway",
+            "message": "timeout"
+          },
+          {
+            "timestamp": 4,
+            "container_name": "worker",
+            "message": "ack"
+          }
+        ],
+        "state_journal": [
+          {
+            "tick": 0,
+            "role": "gateway",
+            "state": {
+              "queued": [],
+              "outbound": [
+                "job"
+              ],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 0,
+            "role": "dispatcher",
+            "state": {
+              "queued": [],
+              "outbound": [
+                "job"
+              ],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 0,
+            "role": "queue",
+            "state": {
+              "queued": [],
+              "outbound": [
+                "job"
+              ],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 0,
+            "role": "worker",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": [
+                [
+                  4,
+                  "job"
+                ]
+              ]
+            }
+          },
+          {
+            "tick": 1,
+            "role": "gateway",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 1,
+            "role": "dispatcher",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 1,
+            "role": "queue",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 1,
+            "role": "worker",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": [
+                [
+                  4,
+                  "job"
+                ]
+              ]
+            }
+          },
+          {
+            "tick": 2,
+            "role": "gateway",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 2,
+            "role": "dispatcher",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 2,
+            "role": "queue",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 2,
+            "role": "worker",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": [
+                [
+                  4,
+                  "job"
+                ]
+              ]
+            }
+          },
+          {
+            "tick": 3,
+            "role": "gateway",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 3,
+            "role": "dispatcher",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 3,
+            "role": "queue",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 3,
+            "role": "worker",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": [
+                [
+                  4,
+                  "job"
+                ]
+              ]
+            }
+          },
+          {
+            "tick": 4,
+            "role": "gateway",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 4,
+            "role": "dispatcher",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 4,
+            "role": "queue",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 4,
+            "role": "worker",
+            "state": {
+              "queued": [],
+              "outbound": [
+                "job"
+              ],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 5,
+            "role": "gateway",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 5,
+            "role": "dispatcher",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 5,
+            "role": "queue",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 5,
+            "role": "worker",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 6,
+            "role": "gateway",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 6,
+            "role": "dispatcher",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 6,
+            "role": "queue",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          },
+          {
+            "tick": 6,
+            "role": "worker",
+            "state": {
+              "queued": [],
+              "outbound": [],
+              "waiting_ack": []
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ECO | Event Count Optimizer</title>
+<meta name="description" content="ECO uses metadata to answer count queries and skip unnecessary scans in compressed CLP-S logs.">
+<link rel="stylesheet" href="style.css"><link rel="icon" href="data:,">
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap top">
+<a class="brand" href="#overview"><svg width="32" height="34" viewBox="0 0 32 34" aria-hidden="true"><path fill="currentColor" d="M1 9 16 1l15 8-15 8zM1 13l15 8 15-8v5l-15 8-15-8zM1 22l15 8 15-8v4l-15 8-15-8z"/></svg>ECO</a>
+<nav id="nav"><a href="#overview" class="active">Overview</a><a href="#benchmarks">Benchmarks</a><a href="#lab">Query lab</a></nav>
+<a class="btn source" href="https://github.com/batis1/ECO" target="_blank" rel="noopener"><i data-lucide="code-xml"></i>Source code<i data-lucide="arrow-up-right"></i></a>
+<button id="menu" aria-expanded="false" aria-label="Toggle navigation" aria-controls="nav"><i data-lucide="menu"></i></button>
+</div></header>
+<main>
+<section id="overview">
+<div class="hero">
+<div class="wrap stage">
+<div class="intro">
+<h1>ECO<span>.</span></h1>
+<p><strong>An Event Count Optimizer for Compressed Log Archives</strong></p>
+<dl class="stack" aria-label="Implementation">
+<div><dt>Rust</dt><dd>Streaming counts</dd></div>
+<div><dt>Python</dt><dd>CLI optimizer</dd></div>
+<div><dt>C++</dt><dd>Native engine</dd></div>
+</dl>
+<div class="ctas"><a class="btn hot" href="#benchmarks">Explore benchmarks<i data-lucide="arrow-down"></i></a><a class="btn" href="assets/ECO.pdf" target="_blank"><i data-lucide="file-text"></i>Research brief<i data-lucide="arrow-up-right"></i></a></div>
+</div>
+<div id="scene" role="group" aria-label="OpenStack query replay">
+<div class="tracehead"><label>OpenStack <select id="query" aria-label="Recorded query"></select><i data-lucide="chevron-down"></i></label>
+</div>
+<div id="predicate"></div>
+<svg id="flow" viewBox="0 0 540 280" role="img" aria-label="Archive decisions grouped by outcome"></svg>
+<div id="phase"></div>
+</div>
+</div></div>
+<div class="strip"><div class="wrap metrics" id="metrics"></div></div>
+</section>
+<section class="wrap section" id="benchmarks">
+<div class="title"><h2>Benchmarks</h2><div class="switch" id="study"><button data-id="cli">CLI Optimizer</button><button data-id="native">Native C++</button></div></div>
+<p class="lead" id="description"></p>
+<div class="panel">
+<div class="controls"><div class="legend" id="legend"></div><div class="selects" id="filters"></div></div>
+<div id="chart"></div>
+<div id="totals" aria-live="polite"></div>
+<div class="chartfoot"><span id="units"></span><button id="export"><i data-lucide="download"></i>CSV</button></div>
+</div>
+<details class="notes"><summary>Benchmark details<i data-lucide="chevron-down"></i></summary><p id="insight"></p></details>
+</section>
+<section id="lab"><div class="wrap section">
+<div class="title"><h2>Query lab</h2></div>
+<p class="lead">See how record order changes the number of archives CLP-S can skip.</p>
+<div class="panel labpanel">
+<div class="controls"><div id="layouts" class="switch"></div></div>
+<div class="labbody"><div><div class="mono" id="probe"></div><div id="blocks"></div><div class="legend"><span><b class="key orange"></b>Scanned</span><span><b class="key"></b>Skipped</span></div></div>
+<div class="readout" aria-live="polite"><div id="skips"></div><p id="reason"></p><div id="labtimes"></div></div></div>
+</div>
+<details class="notes"><summary>How the test works<i data-lucide="chevron-down"></i></summary>
+<p>Both queries use the same Rust code to count errors across six services. One also checks for the service field so CLP-S can skip archives that lack it.</p>
+<p>One probe returned 131 matches per layout. The tiles show archive counts. Their order and animation speed are illustrative.</p>
+<p>Each time is the median of three batches, with two incidents per batch and a 96 MiB memory limit.</p></details>
+</div></section>
+</main>
+<footer><div class="wrap"><a href="#overview">Back to top <i data-lucide="arrow-up"></i></a></div></footer>
+</body></html>

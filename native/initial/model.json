@@ -1,0 +1,29 @@
+{
+  "bins": [
+    [
+      0.35,
+      0
+    ],
+    [
+      0.3,
+      0
+    ],
+    [
+      0.3,
+      0
+    ]
+  ],
+  "hybrid": [
+    0.25,
+    256
+  ],
+  "global": 0.35,
+  "binary": "e1e19d0e54393d6fe0093f12cd54af36b6920af12a44d3357e5393a205904dca",
+  "queries": {
+    "Hadoop": "45001b58de0c0c30be139ec42cb4e4c14bd4820a1abee15db9f3c83197a4c1e2",
+    "OpenSSH": "f06c10cde96d8e65644136f437c035030c97ee813283e864ab9e2a510b916f96",
+    "BGL": "e6254a8dc294b4575208e26d7da336bfa7e3499b6129460101e466af03094500",
+    "Spark": "3bf491146845528384d8b0d664ba0e38ccca3255d47baf1a4c873e22795ccdc7"
+  },
+  "driver": "afa1bd683861f4a00f3a959d9e562904b743b87e4e0f1b3df9b58f173d83cdd1"
+}

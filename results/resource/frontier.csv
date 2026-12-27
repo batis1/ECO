@@ -1,0 +1,15 @@
+layout,mode,online_dominated_by,unprepared_dominated_by
+high-case,summary,,
+high-mixed,summary,,
+near-case,summary,,
+near-eight,summary,,
+near-mixed,summary,,
+near-service,summary,,
+small-mixed,hybrid,fused summary,fused
+small-mixed,fused,summary,
+small-mixed,unique,summary,
+small-mixed,summary,,
+small-mixed,seq,hybrid fused unique summary early routed,hybrid fused unique early routed
+small-mixed,early,summary,
+small-mixed,par,hybrid fused unique summary seq early routed,hybrid fused unique seq early routed
+small-mixed,routed,summary early,early

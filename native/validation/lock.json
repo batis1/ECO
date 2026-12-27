@@ -1,0 +1,23 @@
+{
+  "binary": "f4f8072ae1a4fda641f80748d8f94fbce7fde68ff59cefc19b1e5d690248d27a",
+  "model": "f7d4afd8d02fcb448d4cb0fc9b7996eae6d5c317984212e66fdcccbfe3096400",
+  "driver": "875dbb83c0381bb276948e64483d3e90c939ef39bc70138711f0afaed9ddc1be",
+  "methods": "PBHCST",
+  "names": [
+    "BGL",
+    "Spark",
+    "Thunderbird"
+  ],
+  "runs": 5,
+  "seeds": [
+    39913,
+    39914,
+    39915
+  ],
+  "compiler_sources": {
+    "Triage.cpp": "acfba624918764f0ef6c6151d5c4ae27d78f58b2854b8f91eb7ae017e2d36479",
+    "Triage.hpp": "8cd0548e06408c6ba538d869343922425dc8feaa18256447696a835e5a999d80",
+    "main.cpp": "a6a2963301172a229a0a3b853161a9a9b3ce4439ba1d3ed25507406105be421b",
+    "experiment.py": "afa1bd683861f4a00f3a959d9e562904b743b87e4e0f1b3df9b58f173d83cdd1"
+  }
+}

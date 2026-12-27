@@ -1,0 +1,424 @@
+{
+  "layouts": [
+    {
+      "layout": "errors1",
+      "files": [
+        {
+          "id": "4321ee97-c773-41f3-9213-ec71c702dc9e",
+          "sha256": "41ca9cafc206ee710b8b6909eb4ca4238f202d67de1b8d29c96eefbf9e068675",
+          "size": 1173565
+        },
+        {
+          "id": "369a7b8a-3e45-4e54-88dd-b859382a0105",
+          "sha256": "34325344e6456d1ae71dcc931b435f7a9bd64e7b9d049080cc0202d2421db2a4",
+          "size": 1190455
+        },
+        {
+          "id": "00ec86e9-b9ad-4f52-91d8-b033346f06ca",
+          "sha256": "8eaa91efadbfd87f8e9b4dd6c477476c1712c145320cf7ac5455478b4166d0f7",
+          "size": 1199095
+        },
+        {
+          "id": "1a0ca259-ad58-4bb6-9cc9-b3e01d4dbe09",
+          "sha256": "5e07f5e36e918f999718ffef4b24632b88c129c1706e747f23a5e9254a62add6",
+          "size": 1279051
+        },
+        {
+          "id": "5d69fb6f-9bd5-4a42-aeb5-4e6cc9770e6b",
+          "sha256": "3515e75f3c2a98a6b804d742e27b79bf4780921b761b30ed10a27ef4b9af7982",
+          "size": 1251076
+        },
+        {
+          "id": "fa92186f-c84a-44a3-af33-34dbcfbd3d1f",
+          "sha256": "a24d96b8d3e95f0209dcaf5d549e2b4d12540bac4e494a3b3342ea6cc9e4ac38",
+          "size": 1196676
+        },
+        {
+          "id": "914b1bd6-ccdb-4323-91ed-85f34b78534c",
+          "sha256": "4f18fe8c689303813092690964b1d98f87a33bc866d6b0b0068560bad2ce266e",
+          "size": 1129700
+        },
+        {
+          "id": "197d79fc-9ab2-48e6-9a14-31e3f226bfac",
+          "sha256": "99935c918eade0d994432950e228b64f1e669f53b91faef758ef2dfa64ccf039",
+          "size": 1209775
+        },
+        {
+          "id": "f1d1445f-d307-4a17-a3a9-3e33e282ea0f",
+          "sha256": "560651c06c6bc7bbcc3541dba0cb9e1da44c6b4c175db83b023fee6df57fdcdf",
+          "size": 1184205
+        },
+        {
+          "id": "9966f1f3-4ab0-4dff-b0e3-822a9ee9b1e2",
+          "sha256": "1144a987369b627780af8554ca61f95578f30daf983358e7edfc9ebbecaaea50",
+          "size": 1258307
+        },
+        {
+          "id": "de5145cd-67a6-4dd4-975a-badcbe207830",
+          "sha256": "90097490e2996f77691119e982b4c49993e99dd96a6d1ae6a5f66b25f431f062",
+          "size": 1240368
+        },
+        {
+          "id": "c856c03b-2b8e-46c2-97b8-dc04aa0e14e5",
+          "sha256": "aceee254a42d8342423be83fd38dc26cf7ddf06d1e85267633432365cfb2b847",
+          "size": 1189928
+        },
+        {
+          "id": "eae4e68d-3b1d-4f87-a190-00f610543fb2",
+          "sha256": "b16e450edcb0af8afe3a1507e37140b73c14698ff0617e24dde30deef838415c",
+          "size": 213082
+        },
+        {
+          "id": "c4c2d355-12fc-4a27-b8e9-240cb725a0bb",
+          "sha256": "e25ba529c954e11a5742a4462bafbb7ce6e8ba41beab9a9d6a6c15871ebead66",
+          "size": 202031
+        },
+        {
+          "id": "0d98f8bf-2b63-4d59-a520-327bb5be153c",
+          "sha256": "26cb86e6e0635f7492dedc3d2b58c92d4ac2b6fee2ee5351e270726d4638088f",
+          "size": 204371
+        },
+        {
+          "id": "724cc43f-db20-4130-bf8b-d2048aa7d1ee",
+          "sha256": "790735c59c37ff21dcae518c767eb4135d6effc57e84e2837432819fdf6fc1dc",
+          "size": 271906
+        },
+        {
+          "id": "8f999c00-664a-42c2-aa13-6a1647069f23",
+          "sha256": "02350b55a404cb87cd5daaa940cc6b0b3ac95f012ef616292ca7137cbb84f192",
+          "size": 212049
+        },
+        {
+          "id": "c66f2590-b0de-4403-87d1-60142799aa84",
+          "sha256": "8ac156da7bc32ab7423ef6b3967499219ef1e8a96a1278f90860533aa63c0c42",
+          "size": 203316
+        }
+      ],
+      "source_bytes": 214291453,
+      "moved": {
+        "i0": 12,
+        "i1": 12,
+        "i2": 12,
+        "i3": 12,
+        "i4": 12,
+        "i5": 12
+      },
+      "catalog_hash": "691a4df364e5b63cd66c311de78f8c0af6cac50e44723e552fa53852103e0d85",
+      "catalog_bytes": 4520,
+      "index_s": 1.2556446990000154,
+      "ingest_s": 1.9384970250000322,
+      "with_field": 1
+    },
+    {
+      "layout": "errors3",
+      "files": [
+        {
+          "id": "d2f129b8-739f-46cb-9073-06ae532dc339",
+          "sha256": "e3a466a4dcb14ed0cdb4fdf789f451213e364a3f42f26edc4db0a6e51aaedd17",
+          "size": 1173039
+        },
+        {
+          "id": "0c0e5602-805d-49f2-867a-3dbeac24a591",
+          "sha256": "7fbe259896c3aa6a0fe82e85f70cd989fdd03a8055b52666da39e9ad629b0f53",
+          "size": 1191487
+        },
+        {
+          "id": "8b65bebc-958e-4f72-b391-d63be712b037",
+          "sha256": "9e2f5c353f252b86bd0dec20b4ad903ecbcc5f7de4ac30ccc895470153a78cdb",
+          "size": 1200582
+        },
+        {
+          "id": "7fa63cb5-d096-46f3-8005-4f139f1dbaaa",
+          "sha256": "0c5a987ade25215d3ecee760d39347f5728ab0d4057b45628e28f90e8857e1e3",
+          "size": 1279054
+        },
+        {
+          "id": "3619503f-47a4-4d04-b6e2-38fb103203f5",
+          "sha256": "7321e52dd0a252ef0285da3076b8c8f9942b56cd8359f3f13ff9a6899508c184",
+          "size": 1251076
+        },
+        {
+          "id": "a163b89f-be27-4475-ac92-1b65826bdd84",
+          "sha256": "804856ab179f6b08f155e6fe7f383278bbd402cf6cd483f69daee0950f8741e7",
+          "size": 1196680
+        },
+        {
+          "id": "432ecb11-5f6d-4632-a3b8-7a632ddbcd5e",
+          "sha256": "bf25e6bc1cea1814d6aa7c8e661e7a56792c12202ae9623360e2fd8dd51fbeb3",
+          "size": 1129698
+        },
+        {
+          "id": "187824ba-e5f4-4114-9e34-84251302c6a2",
+          "sha256": "c45a0abf7d80095ef649b5291fdeaec7f449d8a10c2290dcf4883a01acf6d90e",
+          "size": 1209780
+        },
+        {
+          "id": "78c4f319-17e7-4bca-b022-fad65762ced1",
+          "sha256": "97c8cfce7c0e5a6fbb60d5b15d1b5e720c4f6adf558a19e351b2aacb25113920",
+          "size": 1184208
+        },
+        {
+          "id": "293564a4-8a1f-42af-98ba-64fc0e75b38e",
+          "sha256": "cc9430d681fc3d4a8d24d31bf5e0fc4d0631e941f2324650e4fac659e16a3df4",
+          "size": 1258311
+        },
+        {
+          "id": "272262ee-aece-4c4d-af93-36569cf28937",
+          "sha256": "bf81dd9779a9c37831344ee70c472851c2357ce4b5bdd9fd3f89524c47be4dd8",
+          "size": 1240367
+        },
+        {
+          "id": "e49b9dba-c90d-4dca-95ac-678184b6b78c",
+          "sha256": "39e34446156beef7dbb9bc089fbe5e1848958b176c2989a6d8a89c59d6d5d91f",
+          "size": 1189929
+        },
+        {
+          "id": "4b1fe530-64a8-4c3d-ade5-1e6b2f3f1029",
+          "sha256": "590d731f66f1ce9cd719a8c990c5a991f817f7140e544a8c11e3fa37cf463858",
+          "size": 213085
+        },
+        {
+          "id": "359b92ce-61c6-40db-874e-d1b7bcf5a261",
+          "sha256": "578dde3f114e6acfe1951975f4f388cc0977429b0012cc4fd447e5484866b083",
+          "size": 202034
+        },
+        {
+          "id": "8062d49a-80d6-481c-9d18-e74c052f21d3",
+          "sha256": "11eef1a7d18c39e2637e3d3e997a1443c18ed30d34f88d2690cdbff376b254ff",
+          "size": 204372
+        },
+        {
+          "id": "85a18eb2-e223-4f35-90c3-8a089b06c3d9",
+          "sha256": "3debf0756c8fa2afe3b4bde8bab903db926ed8df1e185cb0a43adcbf21ae579d",
+          "size": 271908
+        },
+        {
+          "id": "a8d51229-56fd-4d1d-aa91-848d46d5f44b",
+          "sha256": "26830512336390b5d0bbd3546cc3a682cf4b56a8f3b16fbeeb82d6ae85790733",
+          "size": 212050
+        },
+        {
+          "id": "8a815400-1acd-4ddb-b065-170a5d97bb0f",
+          "sha256": "20ba1f99ea72d37883f3bf8037d29d3faa9d0df34896ced7c2a2b05eb8e9bd24",
+          "size": 203315
+        }
+      ],
+      "source_bytes": 214291453,
+      "moved": {
+        "i0": 12,
+        "i1": 12,
+        "i2": 12,
+        "i3": 12,
+        "i4": 12,
+        "i5": 12
+      },
+      "catalog_hash": "65e47083f4b5dbaea96102f047155e9a482f2fc808cc34d5550b292ff09db72c",
+      "catalog_bytes": 5320,
+      "index_s": 1.2449197059999904,
+      "ingest_s": 1.9120205299999782,
+      "with_field": 3
+    },
+    {
+      "layout": "errors6",
+      "files": [
+        {
+          "id": "667c1519-f38e-43d4-b1a4-1983b6cee148",
+          "sha256": "a56b0ef2e7a511e08cac8287a65ebf1ece42634fa649874ac834674c05aadd2b",
+          "size": 1172894
+        },
+        {
+          "id": "548ed102-a1a2-4e4c-9d0c-7a6fb683acbf",
+          "sha256": "d94f417abc814c860883834337a6102c64af29fe65845bb47c525384cf8f6df9",
+          "size": 1191333
+        },
+        {
+          "id": "4644ec23-4331-4de9-9777-7f332d387604",
+          "sha256": "c852252bdb24939507734d66770d939d4edb488919fd8754102735a50cc5bac6",
+          "size": 1200419
+        },
+        {
+          "id": "2e7f78ae-f25d-4c41-b133-a062fc15a613",
+          "sha256": "eb10a4619633d47243feaf4df7dd1aee33ff32f81d2867e0456187e1ec8be92f",
+          "size": 1279898
+        },
+        {
+          "id": "782e6e3f-8d5f-432d-b507-24b913a771de",
+          "sha256": "d78aa9074e23cf85da732adcdb2ee2a8b4241a9cfa5eda39a7866d7f2826934f",
+          "size": 1251960
+        },
+        {
+          "id": "8f433bf8-9c91-4516-9ca9-bfc7dc6192d7",
+          "sha256": "fa9fda125953e1394e2eae32b447ac03efbde188242fcc5b3f54ec246a190942",
+          "size": 1197513
+        },
+        {
+          "id": "1af5ae9d-fb22-49f7-8f28-5e4522c9fc99",
+          "sha256": "32b07be45667d62025e3b020c1778e13790f98e77a58a362adb0f26a1b32306f",
+          "size": 1129700
+        },
+        {
+          "id": "735dad27-df8e-4a0a-adcb-a1c644e90a2b",
+          "sha256": "72d4a1f773e3dc67b1d64e2e8e65423d13b19851b4ba29d20ecd7eb509154b4e",
+          "size": 1209781
+        },
+        {
+          "id": "510b850c-bb17-4324-84ff-84cede4a21fe",
+          "sha256": "a2e8f74ba542c8e210780ae9646df2e4319b88efa8909cf39cf65c8613b63534",
+          "size": 1184208
+        },
+        {
+          "id": "ca3cec9c-2044-41ac-a72d-d5ec5b430793",
+          "sha256": "a865d83d45e25dc150e1bf166d50fce5b58391578de227498882f6506c1b5d52",
+          "size": 1258312
+        },
+        {
+          "id": "eb04bd39-fd77-4cd9-8bd4-f65ba3a05367",
+          "sha256": "363f222772966d58f674a03ab51cc3b6e4e6751f010615fc8ad670cc6df28d70",
+          "size": 1240370
+        },
+        {
+          "id": "834b27be-b994-45ce-ac19-8fcb94245724",
+          "sha256": "9c14bca82553e8fa0b65ac7fd65c680e9c4950220f8b215166729d68f6da99ea",
+          "size": 1189930
+        },
+        {
+          "id": "6875ceb4-05d2-40f5-9623-4d03f232df2f",
+          "sha256": "02783f7654e79cb625b1a08ba3b076fcde6306240e817fac51de571ad03e3b26",
+          "size": 213084
+        },
+        {
+          "id": "d19e3e76-e6da-4f68-b088-38b6de61e9d3",
+          "sha256": "4987ff890643a383d7addc249f3393bbd5c83d850f02620abfe758a40994b5a7",
+          "size": 202034
+        },
+        {
+          "id": "e6c70fff-97e6-4e0d-b0f3-d14774d00652",
+          "sha256": "1e76ed91ba47ba5f44536f96c724425b8ca76c64d1912f270e8a2c52968267c8",
+          "size": 204373
+        },
+        {
+          "id": "edc77690-000c-48ad-9580-3b16025a3b84",
+          "sha256": "53fa8413843e299751bd145e15fc2c68b9472f7df25e2fe649472346192fa8a8",
+          "size": 271905
+        },
+        {
+          "id": "da7321bf-55c6-4d7f-aebc-7fdd9ce98793",
+          "sha256": "c2ed5a15f1c13be840bfceae4ce25ff6da6b1a6507a826c8c4156a9bcf7d99ed",
+          "size": 212048
+        },
+        {
+          "id": "c75b4b84-0a12-4676-b913-22a808f13983",
+          "sha256": "d4ff8ce86a0afdb9aae18c9559e487b8fc0905bf5a3a894e9c7107946694b13d",
+          "size": 203315
+        }
+      ],
+      "source_bytes": 214291453,
+      "moved": {
+        "i0": 12,
+        "i1": 12,
+        "i2": 12,
+        "i3": 12,
+        "i4": 12,
+        "i5": 12
+      },
+      "catalog_hash": "f6dca1ce1df8fd7afde3f578a58e98052df0f387b5658f12640a133fbcc2233d",
+      "catalog_bytes": 6053,
+      "index_s": 1.283021586000018,
+      "ingest_s": 1.9040043249999599,
+      "with_field": 6
+    }
+  ],
+  "oracle": {
+    "i0": {
+      "frontend_ok": 24125,
+      "currencyservice_ok": 22790,
+      "cartservice_ok": 7463,
+      "adservice_ok": 2211,
+      "recommendationservice_ok": 5542,
+      "shippingservice_ok": 4534,
+      "checkoutservice_ok": 864,
+      "paymentservice_ok": 576,
+      "emailservice_ok": 288,
+      "redis_ok": 25,
+      "frontend_error": 2138,
+      "adservice_error": 2
+    },
+    "i1": {
+      "frontend_ok": 22655,
+      "currencyservice_ok": 20154,
+      "cartservice_ok": 6929,
+      "adservice_ok": 4369,
+      "recommendationservice_ok": 5084,
+      "shippingservice_ok": 3484,
+      "checkoutservice_ok": 769,
+      "paymentservice_ok": 514,
+      "emailservice_ok": 256,
+      "redis_ok": 20,
+      "paymentservice_error": 1,
+      "frontend_error": 396,
+      "cartservice_error": 394
+    },
+    "i2": {
+      "recommendationservice_ok": 5397,
+      "shippingservice_ok": 4298,
+      "currencyservice_ok": 23711,
+      "frontend_ok": 24083,
+      "adservice_ok": 4364,
+      "cartservice_ok": 7297,
+      "checkoutservice_ok": 626,
+      "paymentservice_ok": 502,
+      "emailservice_ok": 149,
+      "redis_ok": 25,
+      "emailservice_error": 8,
+      "checkoutservice_error": 125,
+      "paymentservice_error": 1,
+      "frontend_error": 1
+    },
+    "i3": {
+      "frontend_ok": 24141,
+      "currencyservice_ok": 22938,
+      "cartservice_ok": 7449,
+      "recommendationservice_ok": 5489,
+      "adservice_ok": 6107,
+      "shippingservice_ok": 4440,
+      "checkoutservice_ok": 890,
+      "paymentservice_ok": 596,
+      "emailservice_ok": 296,
+      "redis_ok": 25,
+      "paymentservice_error": 2,
+      "frontend_error": 1765,
+      "adservice_error": 3478
+    },
+    "i4": {
+      "frontend_ok": 24437,
+      "currencyservice_ok": 23947,
+      "cartservice_ok": 7491,
+      "recommendationservice_ok": 5508,
+      "adservice_ok": 4385,
+      "shippingservice_ok": 4468,
+      "checkoutservice_ok": 697,
+      "paymentservice_ok": 552,
+      "emailservice_ok": 150,
+      "redis_ok": 25,
+      "paymentservice_error": 2,
+      "frontend_error": 2,
+      "checkoutservice_error": 127
+    },
+    "i5": {
+      "currencyservice_ok": 20670,
+      "recommendationservice_ok": 5115,
+      "adservice_ok": 4408,
+      "frontend_ok": 23042,
+      "cartservice_ok": 7068,
+      "shippingservice_ok": 3596,
+      "checkoutservice_ok": 850,
+      "paymentservice_ok": 568,
+      "emailservice_ok": 283,
+      "redis_ok": 25,
+      "cartservice_error": 407,
+      "frontend_error": 408,
+      "paymentservice_error": 1
+    }
+  },
+  "clp_sha256": "0e93160258eb5e1e1c28f3e0ab8c7e0699b8cb835e36039c26fb510ce4556895"
+}

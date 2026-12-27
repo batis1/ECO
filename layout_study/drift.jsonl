@@ -1,0 +1,4 @@
+{"condition": "consistent", "original": 2, "exists": 2, "service": 2, "use_guard": true, "selected": 2}
+{"condition": "absent", "original": 2, "exists": 1, "service": 1, "use_guard": false, "selected": 2}
+{"condition": "null", "original": 2, "exists": 2, "service": 1, "use_guard": false, "selected": 2}
+{"condition": "different", "original": 2, "exists": 2, "service": 1, "use_guard": false, "selected": 2}

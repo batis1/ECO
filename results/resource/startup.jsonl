@@ -1,0 +1,8 @@
+{"kind": "clp_help", "wall_ms": 104.306675, "cpu_ms": 43.572, "peak_bytes": 46448640}
+{"kind": "python_empty", "wall_ms": 77.948696, "cpu_ms": 54.937, "peak_bytes": 4444160}
+{"kind": "clp_help", "wall_ms": 45.857381, "cpu_ms": 14.541, "peak_bytes": 2084864}
+{"kind": "python_empty", "wall_ms": 45.660038, "cpu_ms": 44.32, "peak_bytes": 4124672}
+{"kind": "clp_help", "wall_ms": 34.871461, "cpu_ms": 13.066, "peak_bytes": 2084864}
+{"kind": "python_empty", "wall_ms": 50.556194, "cpu_ms": 47.013, "peak_bytes": 4468736}
+{"kind": "clp_help", "wall_ms": 36.662804, "cpu_ms": 13.868, "peak_bytes": 2084864}
+{"kind": "python_empty", "wall_ms": 42.008236, "cpu_ms": 39.649, "peak_bytes": 4444160}

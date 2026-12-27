@@ -1,0 +1,283 @@
+{
+  "dataset": "HealthApp",
+  "n": 212394,
+  "source": "004b5f8425efee0a74ba318f7b3397802919d5613c8ae84d40c702f3466240b8",
+  "binary": "0e93160258eb5e1e1c28f3e0ab8c7e0699b8cb835e36039c26fb510ce4556895",
+  "index_s": 0.05858433700004184,
+  "compress_s": 0.7357763030000228,
+  "json_bytes": 21788204,
+  "single_s": 0.2544002829999954,
+  "single_bytes": 1419600,
+  "shard_bytes": 1521092,
+  "index_bytes": 42429,
+  "seal": {
+    "index.json": "0d7a1cb04898c76c66db290fe4d8efa31f0d50d84b4c7dc062af5a3056c5be90",
+    "shards/aa9daa3c-fd63-4f58-baa2-ece2b39137f4": "2ff051758c3974251f6c7dce36e5f49da426f1576513633a9f5b34a9405257c0",
+    "shards/9bd7c442-d0ee-4fa4-b339-143fcc85551b": "87c74a0d0160eefd5f884ee7b78116523dd6a8c9196ba7987b749d54e5b0d7dd",
+    "shards/2aab5a1a-e412-45e7-a978-3244758f9102": "da8e5934f27b364476c757486522fe0c4c4e2696a872e77038eab91dc5ba44ee",
+    "shards/2a422c34-4c09-489d-aad2-f84fe8ffb0e5": "cd37690966f454857be165ed61f10b18e602d66370a6e9d15c8b233e6ff63f80",
+    "shards/7933f030-9605-4f0a-8772-fd6bead8c4d9": "34e0f2aba844f5aa323f45e851a8b1645029b292942766d50cdd595fff9fd90c",
+    "shards/51b07ba2-33f5-4793-8083-b67afe72b4a4": "a50dbb6eb2323db339ad4bff423b6ec3ffbe2875ee198a8cd86df973f4d7fa94",
+    "shards/55997102-c232-4fff-baca-c35a73916118": "d9b7a25ebc03f7725f76bf724d4ead8f47548936e47061bc139c55cf844904c5",
+    "shards/5f50f8d1-856d-43d8-b508-f3e018f39a8d": "fd62f40e2cbd49a5b84cc6ff94c808a06e8bdf2ad94078d23d7029be2fb7c92e",
+    "shards/2b1a6d38-8a48-4682-ad5f-74e77fa4fb08": "601b8e74f98e88494055b203b5072d6baf88d8c12daf715b2dbdaebef03516ac",
+    "shards/b315a954-5ca0-4b72-be31-b9443f62dc67": "5e591537f38f9f4c04e1e66ed84f6d78f50da42acf6e8fff00b262dd9ee1185d",
+    "shards/2f5f0e37-ed64-4f63-9817-f3cc335f5fee": "94d8e61ee7b74727bebbbe3e796b69ef156e389e0c9472103674eaf8b9b6de81",
+    "shards/9c4c1391-8b46-4a8b-9b34-6db709a6d375": "e046136061afd4033b67c2a6c552158b038267ebf79d3279e0ee32a6e580c1b0",
+    "shards/d6ba59a3-6493-4010-adbc-2d555f8a1829": "50139955e1f4e875a376005922c85e8ae6892d26dd1192298704eb3656d632f9",
+    "shards/a8dc6847-51f7-430a-aa5d-9efb2851f0b1": "5a35723d6e29dea05cadf71928ddd703df174a8b7ecbe5e23ebc799e616d8328",
+    "shards/dec248af-ea2a-4231-b1ea-52b7d8223809": "42185d4668ac36fb33c552e89e0f0feef5b7b0b239980b7a34e4ee85e136fc38",
+    "shards/cc0a34c9-c4c6-42d3-add0-4aefe19feb6f": "e057efd391e248c6fa858fbeaa1324fe78004f7abea933aecd67c137505d5e61",
+    "single/28e8a021-f383-4756-b5f3-37baac92029e": "b53b430957c780e4b971d867b4e4857159a191e9528265ff7368de95326c19c6"
+  },
+  "queries": [
+    {
+      "id": "r0",
+      "event": "E93",
+      "lo": 131912,
+      "hi": 134034,
+      "min_size": 0,
+      "frequency": "occurrence",
+      "width": 0.01
+    },
+    {
+      "id": "r1",
+      "event": "E153",
+      "lo": 11905,
+      "hi": 65002,
+      "min_size": 0,
+      "frequency": "occurrence",
+      "width": 0.25
+    },
+    {
+      "id": "r2",
+      "event": "E93",
+      "lo": 81563,
+      "hi": 187759,
+      "min_size": 0,
+      "frequency": "occurrence",
+      "width": 0.5
+    },
+    {
+      "id": "r3",
+      "event": "E36",
+      "lo": 1,
+      "hi": 212394,
+      "min_size": 0,
+      "frequency": "occurrence",
+      "width": 1.0
+    },
+    {
+      "id": "r4",
+      "event": "E156",
+      "lo": 12053,
+      "hi": 14175,
+      "min_size": 28,
+      "frequency": "occurrence",
+      "width": 0.01
+    },
+    {
+      "id": "r5",
+      "event": "E93",
+      "lo": 43045,
+      "hi": 96142,
+      "min_size": 78,
+      "frequency": "occurrence",
+      "width": 0.25
+    },
+    {
+      "id": "r6",
+      "event": "E50",
+      "lo": 591,
+      "hi": 106787,
+      "min_size": 67,
+      "frequency": "occurrence",
+      "width": 0.5
+    },
+    {
+      "id": "r7",
+      "event": "E60",
+      "lo": 1,
+      "hi": 212394,
+      "min_size": 52,
+      "frequency": "occurrence",
+      "width": 1.0
+    },
+    {
+      "id": "r8",
+      "event": "E131",
+      "lo": 95468,
+      "hi": 97590,
+      "min_size": 0,
+      "frequency": "occurrence",
+      "width": 0.01
+    },
+    {
+      "id": "r9",
+      "event": "E124",
+      "lo": 11983,
+      "hi": 65080,
+      "min_size": 0,
+      "frequency": "occurrence",
+      "width": 0.25
+    },
+    {
+      "id": "r10",
+      "event": "E131",
+      "lo": 2881,
+      "hi": 109077,
+      "min_size": 0,
+      "frequency": "occurrence",
+      "width": 0.5
+    },
+    {
+      "id": "r11",
+      "event": "E131",
+      "lo": 1,
+      "hi": 212394,
+      "min_size": 0,
+      "frequency": "occurrence",
+      "width": 1.0
+    },
+    {
+      "id": "r12",
+      "event": "E90",
+      "lo": 2533,
+      "hi": 4655,
+      "min_size": 74,
+      "frequency": "occurrence",
+      "width": 0.01
+    },
+    {
+      "id": "r13",
+      "event": "E156",
+      "lo": 102046,
+      "hi": 155143,
+      "min_size": 22,
+      "frequency": "occurrence",
+      "width": 0.25
+    },
+    {
+      "id": "r14",
+      "event": "E137",
+      "lo": 52015,
+      "hi": 158211,
+      "min_size": 50,
+      "frequency": "occurrence",
+      "width": 0.5
+    },
+    {
+      "id": "r15",
+      "event": "E131",
+      "lo": 1,
+      "hi": 212394,
+      "min_size": 23,
+      "frequency": "occurrence",
+      "width": 1.0
+    },
+    {
+      "id": "r16",
+      "event": "E63",
+      "lo": 4944,
+      "hi": 7066,
+      "min_size": 0,
+      "frequency": "occurrence",
+      "width": 0.01
+    },
+    {
+      "id": "r17",
+      "event": "E93",
+      "lo": 3644,
+      "hi": 56741,
+      "min_size": 0,
+      "frequency": "occurrence",
+      "width": 0.25
+    },
+    {
+      "id": "r18",
+      "event": "E156",
+      "lo": 77398,
+      "hi": 183594,
+      "min_size": 0,
+      "frequency": "occurrence",
+      "width": 0.5
+    },
+    {
+      "id": "r19",
+      "event": "E93",
+      "lo": 1,
+      "hi": 212394,
+      "min_size": 0,
+      "frequency": "occurrence",
+      "width": 1.0
+    },
+    {
+      "id": "r20",
+      "event": "E131",
+      "lo": 27036,
+      "hi": 29158,
+      "min_size": 24,
+      "frequency": "occurrence",
+      "width": 0.01
+    },
+    {
+      "id": "r21",
+      "event": "E93",
+      "lo": 2194,
+      "hi": 55291,
+      "min_size": 75,
+      "frequency": "occurrence",
+      "width": 0.25
+    },
+    {
+      "id": "r22",
+      "event": "E93",
+      "lo": 14650,
+      "hi": 120846,
+      "min_size": 77,
+      "frequency": "occurrence",
+      "width": 0.5
+    },
+    {
+      "id": "r23",
+      "event": "E35",
+      "lo": 1,
+      "hi": 212394,
+      "min_size": 44,
+      "frequency": "occurrence",
+      "width": 1.0
+    }
+  ],
+  "answers": {
+    "r0": 270,
+    "r1": 2,
+    "r2": 13677,
+    "r3": 27426,
+    "r4": 339,
+    "r5": 3937,
+    "r6": 3866,
+    "r7": 3156,
+    "r8": 319,
+    "r9": 1788,
+    "r10": 14945,
+    "r11": 30161,
+    "r12": 296,
+    "r13": 6660,
+    "r14": 769,
+    "r15": 27924,
+    "r16": 14,
+    "r17": 6844,
+    "r18": 11879,
+    "r19": 27431,
+    "r20": 288,
+    "r21": 6078,
+    "r22": 10433,
+    "r23": 16918
+  },
+  "validate_s": 0.019864875999985543,
+  "cpu": [
+    0
+  ],
+  "system": "6.18.33.2-microsoft-standard-WSL2",
+  "py": "3.12.3"
+}

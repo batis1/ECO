@@ -1,0 +1,12 @@
+node_modules/
+website/dist/
+output/
+*.zip
+*.pyc
+__pycache__/
+.vercel/
+.env*
+target/
+.local/
+results/rust-tests.txt
+results/resource/reproduction/rust.txt

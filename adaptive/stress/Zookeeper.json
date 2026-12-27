@@ -1,0 +1,283 @@
+{
+  "dataset": "Zookeeper",
+  "n": 74273,
+  "source": "653dfe8f1f4ec886d3fad87f03dd221eabf2b5714dc0390ff4001b792855dc93",
+  "binary": "0e93160258eb5e1e1c28f3e0ab8c7e0699b8cb835e36039c26fb510ce4556895",
+  "index_s": 0.019137251999978844,
+  "compress_s": 0.5717538559999582,
+  "json_bytes": 7287750,
+  "single_s": 0.09819759199999112,
+  "single_bytes": 277325,
+  "shard_bytes": 333369,
+  "index_bytes": 15835,
+  "seal": {
+    "index.json": "84da838b78b737e3f564ca1aed96f597af8d3685ad9ed6ff4ad8317721155b3d",
+    "shards/b72e2869-1676-4b16-ae7d-40e36c0f8174": "28bfa84420a459e936f389a6a9643b07a5f80a18185b59d47192282ee894fac1",
+    "shards/0c5a6567-1e7c-448a-9e72-63bbfe6ece0e": "792a6b140590a8a02af3744840cde5b0daf6a79616e210d2c31a770bd2d95a2d",
+    "shards/55a596a9-ec3e-4587-b197-e477539fe1b3": "96179ee24aea19b2c93a0ca9c99d3fa780680fcfeb967b8711cc3c97f87b5236",
+    "shards/8096145c-c6a6-4cb0-ba98-d14d82efa5eb": "fcd9c59c05e4e5873827a5886dd9024442d953b4700d2c95f647f682540645a6",
+    "shards/6fcd2b90-733a-4f5b-8e02-36ffef06bec8": "7ee17f4f3da8e3bdc3cabaad845b97f320261da005e3d456a886209896e49675",
+    "shards/76e9704d-ae46-49ff-9545-9c3846c1f066": "ad8035dba28c206b5e995ce1585d53ca196ae84acfabbb8e60601f54cebc9ed6",
+    "shards/5180bf32-5111-479f-9d10-b77967315bc6": "0b522d28fbb908e482f3bf4ae65574007976df475167047ef24032ec7920ffeb",
+    "shards/6d97919c-339a-41d2-8d38-3b3ca61be893": "287451ea625d328ee39e34ab06fbfdcc147d156710b8bd7df16dfb81706ba72b",
+    "shards/921c17a8-9e33-440b-b45f-6a14167f2319": "12423b765d778cadabf717b82c701773c517529f158540d6a1112da6917f1f3c",
+    "shards/dac9b7d5-3602-49fe-ad53-4675a4350667": "7f2fe3b8694d5fd0a74fa48ebb8a6d134669e3a420166d8c27dcb171697853ad",
+    "shards/30c105e7-2967-4251-aa46-8e79c1129a5b": "172fe8e8b7605845267ce382e3aff3db5d284f539ec69149b92dd0ee68bffe78",
+    "shards/6f0c2c61-d2cc-4a84-9925-0423bc937419": "c1298c85212a9c8cddbe25308b95ba83378526836d437cd07356cc4e44837433",
+    "shards/8e52b8ba-4119-4478-bcd4-d3d107366075": "db3875c761c6e047a57c6a97c9874f38cca9f81fe341fada2575a7e09745f7e8",
+    "shards/8a968958-8393-4471-8a48-18ce76357e44": "9f5b16eba0a26e4ff78f01676ad6cc74ead984710132fb03a3e36a7d66e8e60b",
+    "shards/e3f15c5c-f814-4ef9-8ae4-52813b681e0c": "e88b67b14970cfb4f8cd3429f387dfddc86ef1fd598ab5e025c6bd79dd9d5731",
+    "shards/da09979a-9867-4450-86e4-d22b9a6414b8": "c1c449018b36cefc5eb9a7321551b460845afc4a9cf644a762bfe25f8ebb5705",
+    "single/a5f83686-d5b5-458d-9d6f-d62944c105f0": "7251e5c50441fdd66e637fcb8f1d635386b21476f213a95b1299451ae72c53d5"
+  },
+  "queries": [
+    {
+      "id": "r0",
+      "event": "E62",
+      "lo": 62022,
+      "hi": 62763,
+      "min_size": 0,
+      "frequency": "occurrence",
+      "width": 0.01
+    },
+    {
+      "id": "r1",
+      "event": "E28",
+      "lo": 1254,
+      "hi": 19821,
+      "min_size": 0,
+      "frequency": "occurrence",
+      "width": 0.25
+    },
+    {
+      "id": "r2",
+      "event": "E45",
+      "lo": 36412,
+      "hi": 73547,
+      "min_size": 0,
+      "frequency": "occurrence",
+      "width": 0.5
+    },
+    {
+      "id": "r3",
+      "event": "E62",
+      "lo": 1,
+      "hi": 74273,
+      "min_size": 0,
+      "frequency": "occurrence",
+      "width": 1.0
+    },
+    {
+      "id": "r4",
+      "event": "E59",
+      "lo": 10871,
+      "hi": 11612,
+      "min_size": 46,
+      "frequency": "occurrence",
+      "width": 0.01
+    },
+    {
+      "id": "r5",
+      "event": "E11",
+      "lo": 33668,
+      "hi": 52235,
+      "min_size": 95,
+      "frequency": "occurrence",
+      "width": 0.25
+    },
+    {
+      "id": "r6",
+      "event": "E17",
+      "lo": 32422,
+      "hi": 69557,
+      "min_size": 92,
+      "frequency": "occurrence",
+      "width": 0.5
+    },
+    {
+      "id": "r7",
+      "event": "E61",
+      "lo": 1,
+      "hi": 74273,
+      "min_size": 26,
+      "frequency": "occurrence",
+      "width": 1.0
+    },
+    {
+      "id": "r8",
+      "event": "E20",
+      "lo": 16693,
+      "hi": 17434,
+      "min_size": 0,
+      "frequency": "occurrence",
+      "width": 0.01
+    },
+    {
+      "id": "r9",
+      "event": "E20",
+      "lo": 4950,
+      "hi": 23517,
+      "min_size": 0,
+      "frequency": "occurrence",
+      "width": 0.25
+    },
+    {
+      "id": "r10",
+      "event": "E61",
+      "lo": 273,
+      "hi": 37408,
+      "min_size": 0,
+      "frequency": "occurrence",
+      "width": 0.5
+    },
+    {
+      "id": "r11",
+      "event": "E59",
+      "lo": 1,
+      "hi": 74273,
+      "min_size": 0,
+      "frequency": "occurrence",
+      "width": 1.0
+    },
+    {
+      "id": "r12",
+      "event": "E20",
+      "lo": 16618,
+      "hi": 17359,
+      "min_size": 46,
+      "frequency": "occurrence",
+      "width": 0.01
+    },
+    {
+      "id": "r13",
+      "event": "E11",
+      "lo": 14428,
+      "hi": 32995,
+      "min_size": 95,
+      "frequency": "occurrence",
+      "width": 0.25
+    },
+    {
+      "id": "r14",
+      "event": "E22",
+      "lo": 6876,
+      "hi": 44011,
+      "min_size": 64,
+      "frequency": "occurrence",
+      "width": 0.5
+    },
+    {
+      "id": "r15",
+      "event": "E22",
+      "lo": 1,
+      "hi": 74273,
+      "min_size": 64,
+      "frequency": "occurrence",
+      "width": 1.0
+    },
+    {
+      "id": "r16",
+      "event": "E5",
+      "lo": 73199,
+      "hi": 73940,
+      "min_size": 0,
+      "frequency": "occurrence",
+      "width": 0.01
+    },
+    {
+      "id": "r17",
+      "event": "E45",
+      "lo": 5808,
+      "hi": 24375,
+      "min_size": 0,
+      "frequency": "occurrence",
+      "width": 0.25
+    },
+    {
+      "id": "r18",
+      "event": "E20",
+      "lo": 20965,
+      "hi": 58100,
+      "min_size": 0,
+      "frequency": "occurrence",
+      "width": 0.5
+    },
+    {
+      "id": "r19",
+      "event": "E62",
+      "lo": 1,
+      "hi": 74273,
+      "min_size": 0,
+      "frequency": "occurrence",
+      "width": 1.0
+    },
+    {
+      "id": "r20",
+      "event": "E28",
+      "lo": 12446,
+      "hi": 13187,
+      "min_size": 57,
+      "frequency": "occurrence",
+      "width": 0.01
+    },
+    {
+      "id": "r21",
+      "event": "E61",
+      "lo": 51407,
+      "hi": 69974,
+      "min_size": 26,
+      "frequency": "occurrence",
+      "width": 0.25
+    },
+    {
+      "id": "r22",
+      "event": "E11",
+      "lo": 33827,
+      "hi": 70962,
+      "min_size": 95,
+      "frequency": "occurrence",
+      "width": 0.5
+    },
+    {
+      "id": "r23",
+      "event": "E61",
+      "lo": 1,
+      "hi": 74273,
+      "min_size": 26,
+      "frequency": "occurrence",
+      "width": 1.0
+    }
+  ],
+  "answers": {
+    "r0": 148,
+    "r1": 3260,
+    "r2": 1258,
+    "r3": 10390,
+    "r4": 148,
+    "r5": 625,
+    "r6": 602,
+    "r7": 10390,
+    "r8": 148,
+    "r9": 2527,
+    "r10": 5402,
+    "r11": 10429,
+    "r12": 148,
+    "r13": 639,
+    "r14": 610,
+    "r15": 1790,
+    "r16": 66,
+    "r17": 646,
+    "r18": 4610,
+    "r19": 10390,
+    "r20": 148,
+    "r21": 3436,
+    "r22": 851,
+    "r23": 10390
+  },
+  "validate_s": 0.021973924000008083,
+  "cpu": [
+    0
+  ],
+  "system": "6.18.33.2-microsoft-standard-WSL2",
+  "py": "3.12.3"
+}

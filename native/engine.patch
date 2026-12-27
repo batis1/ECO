@@ -1,0 +1,26 @@
+diff --git a/components/core/src/clp_s/ArchiveReader.hpp b/components/core/src/clp_s/ArchiveReader.hpp
+--- a/components/core/src/clp_s/ArchiveReader.hpp
++++ b/components/core/src/clp_s/ArchiveReader.hpp
+@@ -24,6 +24,10 @@
+ #include <clp_s/TimestampDictionaryReader.hpp>
+ 
+ namespace clp_s {
++class TriageIndex;
+ class ArchiveReader {
+ public:
++    // Materialize the validated flat event projection from an open local archive.
++    void append_triage(TriageIndex& index);
++
+     class OperationFailed : public TraceableException {
+diff --git a/components/core/src/clp_s/SchemaReader.hpp b/components/core/src/clp_s/SchemaReader.hpp
+--- a/components/core/src/clp_s/SchemaReader.hpp
++++ b/components/core/src/clp_s/SchemaReader.hpp
+@@ -105,6 +105,9 @@
+     // Constructor
+     SchemaReader() = default;
+ 
++    // The archive reader can visit typed CLP columns without reconstructing JSON.
++    friend class ArchiveReader;
++
+     // Destructor
+     ~SchemaReader() { delete_columns(); }

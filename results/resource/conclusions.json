@@ -1,0 +1,23 @@
+{
+  "rows": 311,
+  "success": 100,
+  "wrong": 0,
+  "selected_depth": 1,
+  "static": "unique",
+  "loss": {
+    "hindsight": 72326.836208,
+    "train_fit": 72326.836208,
+    "validation_static": 72326.836208
+  },
+  "repeats": 18,
+  "failures": {
+    "early": 18,
+    "fused": 36,
+    "hybrid": 30,
+    "par": 37,
+    "routed": 36,
+    "seq": 24,
+    "summary": 0,
+    "unique": 30
+  }
+}

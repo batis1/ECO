@@ -1,0 +1,6 @@
+{"counts":[20,18374,18374,54754],"mode":"build_summary","sampled_peak_tree_rss_bytes":50548736,"samples":197}
+{"counts":[20,18374,18374,54754],"mode":"sequential","sampled_peak_tree_rss_bytes":47828992,"samples":196}
+{"counts":[20,18374,18374,54754],"mode":"parallel","sampled_peak_tree_rss_bytes":128274432,"samples":110}
+{"counts":[20,18374,18374,54754],"mode":"stream_fused","sampled_peak_tree_rss_bytes":50061312,"samples":223}
+{"counts":[20,18374,18374,54754],"mode":"stream_broad","sampled_peak_tree_rss_bytes":49819648,"samples":160}
+{"counts":[20,18374,18374,54754],"mode":"summary","sampled_peak_tree_rss_bytes":19034112,"samples":94}

@@ -1,0 +1,1 @@
+{"case_id": "re2-ob-0001", "ranks": ["redis", "checkoutservice", "cartservice", "currencyservice", "emailservice", "shippingservice", "paymentservice"], "model": "upstream-baro/known-onset/service-projection", "trajectory": "predictions.jsonl.trajectories/re2-ob-0001.jsonl", "usage": {"tool_calls": 2}}
