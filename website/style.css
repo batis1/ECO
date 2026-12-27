@@ -29,8 +29,7 @@ nav a.active:after{content:'';position:absolute;left:0;bottom:-1px;width:100%;he
 .tracehead,.tracehead label{display:flex;align-items:center;gap:14px;font-weight:600}
 .tracehead{justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:12px}
 #query{width:154px;font-variant-numeric:tabular-nums}
-#predicate,#phase{font:14px var(--mono);color:#526478;text-align:center;margin:15px 0}
-#phase{color:#242a34;margin:6px 0;height:20px}
+#flow{margin-top:22px}
 #flow{width:100%;display:block;fill:#202b36;text-anchor:middle}
 .wire,.pulse{fill:none;stroke:currentColor;stroke-width:1.5}
 .wire{opacity:.2}
@@ -162,9 +161,8 @@ footer .wrap{justify-content:flex-end;padding:28px 0;color:#484f5c;font-size:14p
  .metrics>div:nth-child(odd){border-left:0}
  .metrics>div:nth-child(n+3){border-top:1px solid var(--line)}
 }
-@media(max-width:1030px){#phase,#predicate{font-size:12px}.tracehead label{gap:7px;font-size:14px}#query{font-size:12px}}
+@media(max-width:1030px){.tracehead label{gap:7px;font-size:14px}#query{font-size:12px}}
 @media(max-width:720px){.stage{padding-bottom:0}#scene{width:100%;margin:auto;padding:30px 0}.intro{padding-top:24px}}
-@media(max-width:355px){#phase,#predicate{font-size:11px}}
 
 /* Translucent surfaces and cool paper background */
 :root{--glass:inset 0 1px 1px #fff,inset 0 -1px 2px #8298ad22,0 3px 12px #3349650a,0 1px 3px #3349650a;--line:#405b7620}
@@ -215,7 +213,6 @@ select::picker(select){background:#f9fcfff5;backdrop-filter:blur(20px);border-co
 .chartfoot,#totals,.labpanel .controls{background:#ecf3f859}
 #lab .panel{background:#ffffff91}
 #query,.ratio,.name,.readout span{color:#31517e}
-#phase{color:#31517e}
 #blocks b.scanned{background:#6496b9}
 @media(max-width:870px){
  nav.open{background:#f8fbfef5;box-shadow:var(--glass);backdrop-filter:blur(22px)}

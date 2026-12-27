@@ -1,17 +1,17 @@
 const get=id=>document.getElementById(id)
 const fmt=n=>n.toLocaleString('en-US')
 const colors=['#657887','#277666','#31517e']
-const names=['ruled out','via index','via CLP-S']
+const names=['skipped','via index','scanned']
 const clamp=v=>Math.max(0,Math.min(1,v))
 export function scene(queries){
  const svg=get('flow'),select=get('query')
  let playing=!matchMedia('(prefers-reduced-motion: reduce)').matches,visible=false
- let t=playing?0:1,last=0,frame,q,files,branches,results,phase
+ let t=playing?0:1,last=0,frame,q,files,branches,results
  const text=(x,y,size,label,style='')=>'<text x="'+x+'" y="'+y+'" font-size="'+size+'" '+style+'>'+label+'</text>'
  select.innerHTML=queries.map(r=>'<option>'+r.event+' · '+r.id.split('-')[1]+'</option>').join('')
  function load(){
   q=queries[select.selectedIndex]
-  get('predicate').textContent='Rows '+fmt(q.lo)+'–'+fmt(q.hi)+'  ·  Size ≥ '+q.min_size+' B'
+  select.title='Rows '+fmt(q.lo)+'–'+fmt(q.hi)+'  ·  Size ≥ '+q.min_size+' B'
   let shapes='',i=0
   const values=[0,q.known,q.value-q.known]
   q.groups.forEach((n,g)=>{
@@ -27,16 +27,10 @@ export function scene(queries){
   svg.innerHTML=shapes+'<g id="answer">'+text(270,264,30,fmt(q.value)+' matches','font-weight="600"')+'</g>'
   svg.setAttribute('aria-label',q.total+' archives grouped by decision. '+q.groups.map((n,i)=>n+' '+names[i]).join(', ')+'. '+fmt(q.value)+' matches.')
   files=[...svg.querySelectorAll('.file')].map(f=>[f.querySelector('.sheet'),f.querySelector('.pulse')])
-  branches=[...svg.querySelectorAll('.branch')];results=get('answer');phase=-1
+  branches=[...svg.querySelectorAll('.branch')];results=get('answer')
   render()
  }
  function render(){
-  const stage=t<.24?0:t<.46?1:t<.71?2:3
-  if(stage!==phase){
-   phase=stage
-   const n=q.groups[2]
-   get('phase').textContent=['Check all 16 archive summaries','Count '+fmt(q.known)+' matches from the index',n?'CLP-S scans '+n+' archive'+(n===1?'':'s'):'No CLP-S scan needed',fmt(q.known)+' + '+fmt(q.value-q.known)+' = '+fmt(q.value)+' exact matches'][stage]
-  }
   files.forEach(([sheet,pulse],i)=>{
    const p=clamp((t-i*.011)/.1)
    sheet.style.color=p>0?'inherit':'#848d99'

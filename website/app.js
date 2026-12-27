@@ -15,10 +15,10 @@ const q=sum(cli.all,'queries')
 const ordered=lab.find(r=>r.layout==='native16')
 const ratio=sum(cli.all,'native')/sum(cli.all,'adaptive')
 el('metrics').innerHTML=[
- [fmt(100*(1-1/ratio),1)+'<em>%</em>','Less total query time',fmt(ratio,2)+'× vs. native CLP-S CLI'],
- [fmt(ordered.fused/ordered.exists,1)+'<em>×</em>','Peak layout speedup','Field check · Ordered 16 MiB'],
- [fmt(100*sum(cli.all,'no_clp')/q)+'<em>%</em>','Index-only queries',sum(cli.all,'no_clp')+' of '+q+' queries avoided CLP-S'],
- [fmt(100*ordered.schema_skips/ordered.archives,1)+'<em>%</em>','Archives skipped on ordered logs',ordered.schema_skips+' of '+ordered.archives+' archives · Ordered 16 MiB probe']
+ [fmt(100*(1-1/ratio),1)+'<em>%</em>','Less query time',fmt(ratio,2)+'× vs. native CLP-S CLI'],
+ [fmt(ordered.fused/ordered.exists,1)+'<em>×</em>','Peak speedup','Field check · Ordered 16 MiB'],
+ [fmt(100*sum(cli.all,'no_clp')/q)+'<em>%</em>','Queries without scans',sum(cli.all,'no_clp')+' of '+q+' queries avoided CLP-S'],
+ [fmt(100*ordered.schema_skips/ordered.archives,1)+'<em>%</em>','Archives skipped (peak)',ordered.schema_skips+' of '+ordered.archives+' archives · Ordered 16 MiB probe']
 ].map(([v,t,n])=>'<div title="'+n+'"><strong>'+v+'</strong><small>'+t+'</small></div>').join('')
 function menu(open){
  el('nav').classList.toggle('open',open)
