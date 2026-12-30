@@ -15,11 +15,11 @@ const q=sum(cli.all,'queries')
 const ordered=lab.find(r=>r.layout==='native16')
 const ratio=sum(cli.all,'native')/sum(cli.all,'adaptive')
 el('metrics').innerHTML=[
- [fmt(100*(1-1/ratio),1)+'<em>%</em>','Less query time',fmt(ratio,2)+'× vs. native CLP-S CLI'],
- [fmt(ordered.fused/ordered.exists,1)+'<em>×</em>','Peak speedup','Field check · Ordered 16 MiB'],
- [fmt(100*sum(cli.all,'no_clp')/q)+'<em>%</em>','Queries without scans',sum(cli.all,'no_clp')+' of '+q+' queries avoided CLP-S'],
- [fmt(100*ordered.schema_skips/ordered.archives,1)+'<em>%</em>','Archives skipped (peak)',ordered.schema_skips+' of '+ordered.archives+' archives · Ordered 16 MiB probe']
-].map(([v,t,n])=>'<div title="'+n+'"><strong>'+v+'</strong><small>'+t+'</small></div>').join('')
+ [fmt(100*(1-1/ratio),1)+'<em>%</em>','Less query time',fmt(ratio,2)+'× as fast as native CLP-S over '+q+' queries, excluding index setup'],
+ [fmt(ordered.fused/ordered.exists,1)+'<em>×</em>','Peak speedup','CLP-S lab test: field check on ordered 16 MiB archives'],
+ [fmt(100*sum(cli.all,'no_clp')/q)+'<em>%</em>','Queries without scans',sum(cli.all,'no_clp')+' of '+q+' benchmark queries never ran CLP-S'],
+ [fmt(100*ordered.schema_skips/ordered.archives,1)+'<em>%</em>','Archives skipped (peak)',ordered.schema_skips+' of '+ordered.archives+' archives in the same lab test']
+].map(([v,t,n])=>'<div><strong>'+v+'</strong><p><b>'+t+'</b>'+n+'</p></div>').join('')
 function menu(open){
  el('nav').classList.toggle('open',open)
  el('menu').setAttribute('aria-expanded',open)
@@ -60,21 +60,21 @@ function render(){
  const label=baselines[study][base],max=Math.max(...rows.flatMap(r=>[r[base],r[k]]))
  const before=sum(rows,base),after=sum(rows,k),gain=(a,b)=>fmt(100*(1-b/a),1)+'%'
  el('description').innerHTML=cpp?'144 queries per system across <strong>'+fmt(sum(rows,'rows'))+' records</strong>.':'ECO was faster than native CLP-S on <strong>'+sum(rows,'wins')+' of '+sum(rows,'queries')+' queries</strong> across six systems.'
- el('legend').innerHTML='<span><b class="key"></b>'+label+'</span><span><b class="key orange"></b>ECO</span>'
+ el('legend').innerHTML='<span><b class="key"></b>'+label+'</span><span><b class="key eco"></b>ECO</span>'
  el('units').textContent='Query time ('+unit+') · Lower is better · Excludes '+(cpp?'loading and index setup':'index setup')
  const bar=v=>'<span class="bar"><b style="width:calc((100% - 78px) * '+v/max+')"></b>'+fmt(v*scale,cpp?2:1)+'</span>'
  const name=r=>r.data||r.dataset.replace('Zookeeper','ZooKeeper')
  el('chart').innerHTML=rows.map(r=>{
-  const ratio=r[base]/r[k],score=Math.abs(ratio-1)<.001?'≈1.00×':ratio.toFixed(2)+'×'
+  const ratio=r[base]/r[k],tie=Math.abs(ratio-1)<.001,score=tie?'≈1.00×':ratio.toFixed(2)+'×'+(ratio<1?'<small>slower</small>':'')
   const detail=cpp?fmt(r.setup_s,2)+' s setup · '+fmt(r.arrays_mib,1)+' MiB across experimental arrays · '+r.short_circuits+' short circuits':r.wins+' of '+r.queries+' faster than native CLP-S · '+r.no_clp+' without a CLP invocation · '+fmt(r.index_ms,1)+' ms index build'
-  return '<div class="record"><button class="row" aria-expanded="false"><span class="name">'+name(r)+'</span><span class="bars">'+bar(r[base])+bar(r[k])+'</span><span class="ratio">'+score+'</span>'+icon('plus')+'</button><div class="breakdown" hidden>'+fmt(r.rows)+' records · '+detail+'</div></div>'
+  return '<div class="record"><button class="row" aria-expanded="false"><span class="name">'+name(r)+'</span><span class="bars">'+bar(r[base])+bar(r[k])+'</span><span class="ratio'+(tie?'':ratio>1?' win':' loss')+'">'+score+'</span>'+icon('plus')+'</button><div class="breakdown" hidden>'+fmt(r.rows)+' records · '+detail+'</div></div>'
  }).join('')
  for(const b of document.querySelectorAll('.row'))b.onclick=()=>{
   b.nextElementSibling.hidden=!b.nextElementSibling.hidden
   b.setAttribute('aria-expanded',!b.nextElementSibling.hidden)
  }
  const change=fmt(Math.abs(1-after/before)*100,1)+'% '+(after<before?'less':'more')+' time'
- el('totals').innerHTML='<strong>Total query time</strong><span>'+fmt(before*scale,2)+' → '+fmt(after*scale,2)+' '+unit+'</span><b>'+change+'</b>'
+ el('totals').innerHTML='<strong>Total query time</strong><span>'+fmt(before*scale,2)+' → '+fmt(after*scale,2)+' '+unit+'</span><b class="'+(after<before?'win':'loss')+'">'+change+'</b>'
  el('insight').textContent=cpp
   ? 'The test used decoded columns. The two-level strategy was faster than ECO on BGL and Spark. On Thunderbird they differed by only 0.002 µs.'
   : 'All '+fmt(sum(rows,'queries')*25)+' timed runs returned exact counts. The index alone answered '+sum(rows,'no_clp')+' queries. Routing reduced total time by '+gain(sum(rows,'aggregate'),after)+' compared with fixed aggregation using the same index.'
@@ -94,6 +94,7 @@ const layouts={
  group64:['Grouped 64 MiB','Grouping records isolates the field in four archives. Only the query with the field check finished within the memory limit.']
 }
 el('layouts').innerHTML=Object.entries(layouts).map(([k,[title]])=>'<button data-id="'+k+'">'+title+'</button>').join('')
+const slowest=Math.max(...lab.flatMap(r=>[r.fused,r.exists]))
 function probe(id){
  const r=lab.find(d=>d.layout===id)
  mark('layouts',id)
@@ -101,7 +102,7 @@ function probe(id){
  el('blocks').innerHTML=Array.from({length:r.archives},(_,i)=>'<b class="'+(i<r.schema_skips?'':'scanned')+'" style="--delay:'+(i%12)*240+'ms"></b>').join('')+icon('arrow-right')
  el('skips').innerHTML='<span>'+r.schema_skips+' / '+r.archives+'</span> archives skipped'
  el('reason').textContent=layouts[id][1]+(r.fused&&r.exists?' The batch ran '+fmt(r.fused/r.exists,2)+'× as fast with the field check.':'')
- el('labtimes').innerHTML=[['Original batch',r.fused],['With field check',r.exists]].map(([t,v])=>'<div><span>'+t+'</span><span>'+(v===null?'Out of memory':fmt(v,3)+' s')+'</span></div>').join('')
+ el('labtimes').innerHTML=[['Original batch',r.fused],['With field check',r.exists]].map(([t,v])=>'<div class="'+(v===null?'oom':'')+'"><span>'+t+'</span><span>'+(v===null?'Out of memory':fmt(v,3)+' s')+'</span><i><b style="width:'+(v===null?100:100*v/slowest)+'%"></b></i></div>').join('')
  paint()
 }
 for(const b of el('layouts').children)b.onclick=()=>probe(b.dataset.id)

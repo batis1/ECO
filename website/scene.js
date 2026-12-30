@@ -1,6 +1,6 @@
 const get=id=>document.getElementById(id)
 const fmt=n=>n.toLocaleString('en-US')
-const colors=['#657887','#277666','#31517e']
+const colors=['var(--skip)','var(--eco)','var(--scan)']
 const names=['skipped','via index','scanned']
 const clamp=v=>Math.max(0,Math.min(1,v))
 export function scene(queries){
@@ -19,10 +19,10 @@ export function scene(queries){
    for(let j=0;j<n;j++,i++){
     const x=22.5+33*i
     const path='M'+x+' 48 C'+x+' 90 '+center+' 67 '+center+' 108'
-    shapes+='<g class="file" color="'+c+'"><path class="wire" d="'+path+'"/><path class="pulse" pathLength="1" d="'+path+'"/><g class="sheet" transform="translate('+(x-12)+' 8)"><rect width="24" height="39" rx="3" fill="currentColor" fill-opacity=".16" stroke="currentColor"/><path d="M5 9h14M5 15h10M5 21h14M5 27h8" stroke="currentColor" stroke-width="2"/></g></g>'
+    shapes+='<g class="file" style="color:'+c+'"><path class="wire" d="'+path+'"/><path class="pulse" pathLength="1" d="'+path+'"/><g class="sheet" transform="translate('+(x-12)+' 8)"><rect width="24" height="39" rx="3" fill="currentColor" fill-opacity=".16" stroke="currentColor"/><path d="M5 9h14M5 15h10M5 21h14M5 27h8" stroke="currentColor" stroke-width="2"/></g></g>'
    }
    const route='M'+center+' 178 C'+center+' 215 270 196 270 228'
-   shapes+='<g class="branch" color="'+c+'"><circle cx="'+center+'" cy="108" r="3" fill="currentColor"/>'+text(center,134,19,n+' '+names[g],'fill="currentColor" font-weight="550"')+text(center,162,19,'+'+fmt(values[g]),'class="amount"')+(g&&n?'<path class="wire" d="'+route+'"/><path class="merge pulse" pathLength="1" d="'+route+'"/>':'')+'</g>'
+   shapes+='<g class="branch" style="color:'+c+'"><circle cx="'+center+'" cy="108" r="3" fill="currentColor"/>'+text(center,134,19,n+' '+names[g],'fill="currentColor" font-weight="550"')+text(center,162,19,'+'+fmt(values[g]),'class="amount"')+(g&&n?'<path class="wire" d="'+route+'"/><path class="merge pulse" pathLength="1" d="'+route+'"/>':'')+'</g>'
   })
   svg.innerHTML=shapes+'<g id="answer">'+text(270,264,30,fmt(q.value)+' matches','font-weight="600"')+'</g>'
   svg.setAttribute('aria-label',q.total+' archives grouped by decision. '+q.groups.map((n,i)=>n+' '+names[i]).join(', ')+'. '+fmt(q.value)+' matches.')

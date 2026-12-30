@@ -19,8 +19,9 @@
 <div class="hero">
 <div class="wrap stage">
 <div class="intro">
-<h1>ECO<span>.</span></h1>
-<p><strong>An Event Count Optimizer for Compressed Log Archives</strong></p>
+<p class="eyebrow"><b>ECO</b> Event Count Optimizer</p>
+<h1>Count log events in half the time<span>.</span></h1>
+<p class="pitch">ECO answers count queries on compressed CLP-S archives from metadata, and scans only the archives it has to.</p>
 <dl class="stack" aria-label="Implementation">
 <div><dt>Rust</dt><dd>Streaming counts</dd></div>
 <div><dt>Python</dt><dd>CLI optimizer</dd></div>
@@ -52,7 +53,7 @@
 <p class="lead">See how record order changes the number of archives CLP-S can skip.</p>
 <div class="panel labpanel">
 <div class="controls"><div id="layouts" class="switch"></div></div>
-<div class="labbody"><div><div class="mono" id="probe"></div><div id="blocks"></div><div class="legend"><span><b class="key orange"></b>Scanned</span><span><b class="key"></b>Skipped</span></div></div>
+<div class="labbody"><div><div class="mono" id="probe"></div><div id="blocks"></div><div class="legend"><span><b class="key scan"></b>Scanned</span><span><b class="key skip"></b>Skipped</span></div></div>
 <div class="readout" aria-live="polite"><div id="skips"></div><p id="reason"></p><div id="labtimes"></div></div></div>
 </div>
 <details class="notes"><summary>How the test works<i data-lucide="chevron-down"></i></summary>
